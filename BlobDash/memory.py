@@ -3,6 +3,22 @@ from dataclasses import dataclass
 
 @dataclass(frozen=True)
 class Memory:
+    TEXTBOX_HEIGHT_TARGET = byte(0x00c0c0)
+    """
+    [8-bit] Textbox Height Target
+    0x60 = Intro/End Cutscene
+    0x68 = Printer Error Textbox
+    0x70 = Pause Menu while Ingame
+    0x90 = Hidden (off screen)
+    """
+
+    TEXTBOX_PRINTING = byte(0x00c0c2)
+    """
+    [8-bit] Textbox Printing
+    0x00 = Printing characters
+    0x01 = Finished printing
+    """
+
     CURRENT_SCENE_ID = byte(0x00c414)
     """
     [8-bit] Current Scene ID
@@ -17,6 +33,7 @@ class Memory:
     0x45 = Game by Screen from Data Clear
     0x50 = Shiny Goals from Title Screen
     0x55 = Game by Screen
+    0x63 = Collection from hat select
     0x65 = Made it to college!
     0x67 = Collection from Hats/Print
     0x6d = Distance Goals
@@ -29,15 +46,25 @@ class Memory:
     0xf2 = Title Screen
     0xfc = Collection > Prints
 
+    // Hats
+    0x21 = Equipped
+    0x31 = Equipped
+    0x71 = Equipped
+    0x81 = Equipped
+
     // Prints
     0x06 = Logo from right
+    0x13 = Made it to college from left
     0x35 = blobs from left
+    0x3b = Made it to college from right
     0x70 = blobs from right
     0x7f = Intro print from left
     0xa1 = Shiny from left
     0xa5 = Intro print from right
     0xc9 = Title monochrome from left
     0xd1 = Shiny from right
+    0xda = Title monochrome from right
+    0xe8 = 100% sticker from left
     0xeb = Logo from left
 
     // Transition flickers for Main Menu
@@ -107,6 +134,18 @@ class Memory:
     0x01 = Easy
     0x02 = Normal
     0x03 = Hard
+    """
+
+    CURRENT_HAT = byte(0x00c429)
+    """
+    [8-bit] Current hat
+    0x01 = Default
+    0x02 = 25 yd (Cap)
+    0x03 = 50 yd
+    0x04 = 75 yd (Flame)
+    0x05 = 100 yd
+    0x06 = 1000 yd (Ghost)
+    0x07 = 2500 yd (Propeller Hat)
     """
 
     CURRENTLY_INTANGIBLE = byte(0x00c42d)

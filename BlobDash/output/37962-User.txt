@@ -1,0 +1,25 @@
+1.0
+~Homebrew~ Blob Dash
+645921:"d0xHc414=133_0xHc414=60_A:0xHc41f_A:0xHc420*256_0>=25":"Sprint":"In a single run, run for 25 yards or more"::::blobdash:1:::::737757
+645922:"d0xHc414=133_0xHc414=60_A:0xHc41f_A:0xHc420*256_0>=50":"Rushing In":"In a single run, run for 50 yards or more"::::blobdash:1:::::737758
+645923:"d0xHc414=133_0xHc414=60_A:0xHc41f_A:0xHc420*256_0>=75":"Keep the Pace":"In a single run, run for 75 yards or more"::::blobdash:1:::::737759
+645924:"d0xHc414=133_0xHc414=60_A:0xHc41f_A:0xHc420*256_0>=100":"Anime Is Real":"In a single run, run for 100 yards or more"::::blobdash:2:::::737760
+645925:"d0xHc414=133_0xHc414=60_A:0xHc421_A:0xHc422*256_0<1000_A:0xHc421_A:0xHc422*256_A:0xHc41f_A:0xHc420*256_0>=1000":"Semi-Marathon":"Run for a total of 1,000 yards"::::blobdash:3:::::737761
+645926:"d0xHc414=133_0xHc414=60_A:0xHc421_A:0xHc422*256_0<2500_A:0xHc421_A:0xHc422*256_A:0xHc41f_A:0xHc420*256_0>=2500":"Marathon":"Run for a total of 2,500 yards"::::blobdash:5:::::737762
+645915:"d0xHc414=133_0xHc414=60_A:0xHc41d_A:0xHc41e*256_0<25_A:0xHc41d_A:0xHc41e*256_A:0xHc425_A:0xHc426*256_0>=25":"Frame That First Dollar":"Collect 25 total shinies":::progression:blobdash:1:::::737751
+645916:"d0xHc414=133_0xHc414=60_A:0xHc41d_A:0xHc41e*256_0<50_A:0xHc41d_A:0xHc41e*256_A:0xHc425_A:0xHc426*256_0>=50":"Getting the Technique Down":"Collect 50 total shinies":::progression:blobdash:1:::::737752
+645917:"d0xHc414=133_0xHc414=60_A:0xHc41d_A:0xHc41e*256_0<100_A:0xHc41d_A:0xHc41e*256_A:0xHc425_A:0xHc426*256_0>=100":"Working Hard":"Collect 100 total shinies":::progression:blobdash:2:::::737753
+645918:"d0xHc414=133_0xHc414=60_A:0xHc41d_A:0xHc41e*256_0<250_A:0xHc41d_A:0xHc41e*256_A:0xHc425_A:0xHc426*256_0>=250":"Prolific Shiny Collector":"Collect 250 total shinies":::progression:blobdash:3:::::737754
+645919:"d0xHc414=133_0xHc414=60_A:0xHc41d_A:0xHc41e*256_0<500_A:0xHc41d_A:0xHc41e*256_A:0xHc425_A:0xHc426*256_0>=500":"Halfway Through":"Collect 500 total shinies":::progression:blobdash:3:::::737755
+645920:"d0xHc414=133_0xHc414=60_A:0xHc41d_A:0xHc41e*256_0<1000_A:0xHc41d_A:0xHc41e*256_A:0xHc425_A:0xHc426*256_0>=1000":"I Made It to COLLEGE!":"Collect 1000 total shinies":::win_condition:blobdash:5:::::737756
+645927:"d0xHc414=133_0xHc414=60_A:0xHc425_A:0xHc426*256_0>=150":"Drowning in Riches":"In a single run, collect 150 shinies or more"::::blobdash:3:::::737787
+645928:"d0xHc414=133_0xHc414=60_A:0xHc425_A:0xHc426*256_0>=50_0xHc427=3":"Hard Earned Cash":"In a single run, collect 50 shinies or more on the hardest difficulty"::::blobdash:5:::::737788
+645929:"d0xHc414=133_0xHc414=60_A:0xHc41f_A:0xHc420*256_0>=250":"Going the Distance":"In a single run, run for 250 yards or more"::::blobdash:3:::::737786
+645930:"d0xHc414=133_0xHc414=60_A:0xHc41f_A:0xHc420*256_0>=75_0xHc427=3":"Experienced Dasher":"In a single run, run for 75 yards or more on the hardest difficulty"::::blobdash:5:::::737777
+645931:"0xHc414=232_d0xHc0c0=144_0xHc0c0=104_d0xHc0c2=1_0xHc0c2=0":"All I Got Was This Stupid Sticker":"Print your hard earned sticker for completing the game"::::blobdash:1:::::737763
+L175625:"d0xHc414=133_0xHc414=60_0xHc427=1":"0=1":"1=1":"A:0xHc425_A:0xHc426*256_M:0":VALUE:"Single Run Shinies Easy":Collect the most shinies in a single run on Easy:0
+L175626:"d0xHc414=133_0xHc414=60_0xHc427=2":"0=1":"1=1":"A:0xHc425_A:0xHc426*256_M:0":VALUE:"Single Run Shinies Normal":Collect the most shinies in a single run on Normal:0
+L175627:"d0xHc414=133_0xHc414=60_0xHc427=3":"0=1":"1=1":"A:0xHc425_A:0xHc426*256_M:0":VALUE:"Single Run Shinies Hard":Collect the most shinies in a single run on Hard:0
+L175628:"d0xHc414=133_0xHc414=60_0xHc427=1":"0=1":"1=1":"A:0xHc41f_A:0xHc420*256_M:0":VALUE:"Single Run Distance Easy":Run the biggest distance in a single run on Easy:0
+L175629:"d0xHc414=133_0xHc414=60_0xHc427=2":"0=1":"1=1":"A:0xHc41f_A:0xHc420*256_M:0":VALUE:"Single Run Distance Normal":Run the biggest distance in a single run on Normal:0
+L175630:"d0xHc414=133_0xHc414=60_0xHc427=3":"0=1":"1=1":"A:0xHc41f_A:0xHc420*256_M:0":VALUE:"Single Run Distance Hard":Run the biggest distance in a single run on Hard:0
