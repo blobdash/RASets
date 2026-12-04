@@ -1,12 +1,21 @@
 # RASets
+## [ChainDive](https://retroachievements.org/game/27503) - Ongoing
 
-## [Megamind: The Blue Defender](https://retroachievements.org/game/22146)
+[Set Plan](https://docs.google.com/spreadsheets/d/e/2PACX-1vRmN4T32tNiP9_2UPetQVMbaXd_NeMk4UUC0c7ok8052heqoyA5NBjxIc09Olk2EfF8muKs9OVbHxPM/pubhtml?gid=758167871&single=true)
 
-[Set Plan](https://docs.google.com/spreadsheets/d/1R4s_ZE9VoLTEUGHUf8Ee-Op9_F1HHBV2PFldtenUOXs/edit)
+[S Ranks Subset Plan](https://docs.google.com/spreadsheets/d/e/2PACX-1vRmN4T32tNiP9_2UPetQVMbaXd_NeMk4UUC0c7ok8052heqoyA5NBjxIc09Olk2EfF8muKs9OVbHxPM/pubhtml?gid=992095316&single=true)
 
-## [Moon](https://retroachievements.org/game/9969)
+## [Blob Dash](https://retroachievements.org/game/37962) - Released 21/10/2026
+
+~no set plan, written without one
+
+## [Moon](https://retroachievements.org/game/9969) - Released 13/10/2026
 
 [Set Plan](https://docs.google.com/spreadsheets/d/1_b4t79kFwnr79sIXErL_YYF7DOSWeQwEfRRFOmwHAgU/edit)
+
+## [Megamind: The Blue Defender](https://retroachievements.org/game/22146) - Released 21/12/2026
+
+[Set Plan](https://docs.google.com/spreadsheets/d/1R4s_ZE9VoLTEUGHUf8Ee-Op9_F1HHBV2PFldtenUOXs/edit)
 
 ## Credits
 
