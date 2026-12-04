@@ -13,7 +13,7 @@
 
 [Set Plan](https://docs.google.com/spreadsheets/d/1_b4t79kFwnr79sIXErL_YYF7DOSWeQwEfRRFOmwHAgU/edit)
 
-## [Megamind: The Blue Defender](https://retroachievements.org/game/22146) - Released 21/12/2026
+## [Megamind: The Blue Defender](https://retroachievements.org/game/22146) - Released 21/07/2026
 
 [Set Plan](https://docs.google.com/spreadsheets/d/1R4s_ZE9VoLTEUGHUf8Ee-Op9_F1HHBV2PFldtenUOXs/edit)
 
