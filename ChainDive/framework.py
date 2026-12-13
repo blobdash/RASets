@@ -4,9 +4,11 @@ from pycheevos.core.helpers import Flag
 from collections import OrderedDict
 
 class achievement_set:
-    def __init__(self, assets, author = ""):
+    def __init__(self, assets, author = "", subset_id: int | None = None, base_id: int = 0):
         self.assets = assets
         self.author = author
+        self.subset_id = subset_id
+        self.base_id = base_id
         self.logic = OrderedDict()
         self.leaderboards = OrderedDict()
     
@@ -28,7 +30,7 @@ class achievement_set:
     def __call__(self, cls):
         _save = cls.save
         def save(set: AchievementSet, *args, **kwargs):
-            i = 0
+            i = self.base_id
             for _, method in cls.__dict__.items():
                 if hasattr(method, "_ach_id"):
                     if method._ach_id is None:
@@ -47,11 +49,13 @@ class achievement_set:
                     ach = Achievement(
                         id=id,
                         title=func.__name__,
-                        description=func.__doc__ or '',
+                        description=func.__doc__ or "",
                         points=0,
                     )
                 func(set, ach)
                 print(f"{ach.id}: {ach.title}")
+                if self.subset_id is not None:
+                    ach.subset_id = self.subset_id
                 set.add_achievement(ach)
                 for group in [ach.core, ach.conditions] + ach.alts:
                     self.clean_logic(group)
@@ -64,10 +68,12 @@ class achievement_set:
                     lb = Leaderboard(
                         id=id,
                         title=func.__name__,
-                        description=func.__doc__ or '',
+                        description=func.__doc__ or "",
                     )
                 func(set, lb)
                 print(f"{lb.id}: {lb.title}")
+                if self.subset_id is not None:
+                    lb.subset_id = self.subset_id
                 set.add_leaderboard(lb)
                 for group in [*lb.start, *lb.cancel, *lb.submit, *lb.value]:
                     self.clean_logic(group)

@@ -1,0 +1,66 @@
+Format:Frames
+FormatType=FRAMES
+
+Lookup:Stage
+0x0=Turba Occupied Zone
+0x1=Nayarseri City
+0x2=Legacy of the Exceeders
+0x3=Giant Observatory
+0x4=Jedda's Laboratory
+0x5=Underground Science City
+0x6=Ragnarok Ruins
+0x7=Elm Air Transport Flight
+0x8=Ruins of Sur
+0x9=Collapsing Ruins of Sur
+0xa=Antimatter Storage
+0xb=Omega Base
+0xc=Snowbound Agora Valley
+0xd=Agora Valley Rift
+0xe=Mount Atna Comm Tower
+0xf=Skies over Atna City
+0x10=Erupting Elzrem
+0x11=Inside Elzrem
+0x12=Egg of the Gods
+0x13=Training
+0x14=Turba Occupied Zone (Time Attack)
+0x15=Ruins of Sur (Time Attack)
+0x16=Collapsing Ruins of Sur (Time Attack)
+0x17=Antimatter Storage (Time Attack)
+0x18=Erupting Elzrem (Time Attack)
+0x19=Turba Occupied Zone (Combo Attack)
+0x1a=Mount Atna Comm Tower (Combo Attack)
+0x1b=Egg of the Gods (Combo Attack)
+
+Lookup:MenuState
+0x2fe270=In the Main Menu
+0x2fe280=Changing some options
+0x2fe2c0=Looking for the extra modes
+0x2fe2d0=Looking for some training
+0x2fe2b0=Saving the game
+0x2fe300=Selecting a level in Time Attack
+0x2fe310=Selecting a level in Combo Attack
+
+Lookup:FMV
+0x4e564c41=Title Movie
+0x4e45504f=Opening Movie
+0x45474944=Title Movie
+0x30415554=Tutorial
+0x49444e45=Ending Movie
+0x46415453=Staff Credits
+0x4c4f4648=Title Movie
+
+Lookup:Rank
+0x0=S
+0x1=A
+0x2=B
+0x3=C
+0x4=D
+0x5=E
+
+Display:
+?0xX3542f4=1?Watching the @FMV(0xX3adec8)
+?0xX36d454<=4?In the title screen
+?0xX39c118>=3138160_0xX39c118<=3138320?@MenuState(0xX39c118)
+?0xX39c118=3138384?Cleared @Stage(0xX36c614) • @Rank(0xH2fe807) Rank • @Frames(0xX36c830) • Max Combo @Number(0xX36c640)x
+?0xX39c118=0?Shark is in @Stage(0xX36c614) • @Number(0xX36c6a8)HP • @Number(0xX36c3c8)x
+Playing ChainDive

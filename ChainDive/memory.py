@@ -18,6 +18,49 @@ class Memory:
     [Float] Grabbed Node X
     """
 
+    STAGE_01_TA_RECORD = dword(0x29a868)
+    """
+    [32-bit] Stage 01 TA Record (in frames)
+    """
+
+    STAGE_02_TA_RECORD = dword(0x29a86c)
+    """
+    [32-bit] Stage 02 TA Record (in frames)
+    """
+
+    STAGE_03_TA_RECORD = dword(0x29a870)
+    """
+    [32-bit] Stage 03 TA Record (in frames)
+    """
+
+    STAGE_04_TA_RECORD = dword(0x29a874)
+    """
+    [32-bit] Stage 04 TA Record (in frames)
+    """
+
+    STAGE_05_TA_RECORD = dword(0x29a878)
+    """
+    [32-bit] Stage 05 TA Record (in frames)
+    """
+
+    STAGE_01_COMBO_ATTACK_RECORD = dword(0x29a87c)
+    """
+    [32-bit] Stage 01 Combo Attack Record
+    // defaults at 0x0a
+    """
+
+    STAGE_02_COMBO_ATTACK_RECORD = dword(0x29a880)
+    """
+    [32-bit] Stage 02 Combo Attack Record
+    // defaults at 0x0a
+    """
+
+    STAGE_03_COMBO_ATTACK_RECORD = dword(0x29a884)
+    """
+    [32-bit] Stage 03 Combo Attack Record
+    // defaults at 0x0a
+    """
+
     TIME_ATTACK_UNLOCKED = dword(0x29a888)
     """
     [32-bit] Time Attack Unlocked
@@ -194,14 +237,56 @@ class Memory:
     // Going further results in reading in VRAM
     """
 
+    FMV_PLAYING = dword(0x3542f4)
+    """
+    [32-bit] FMV Playing
+    0x00 = No
+    0x01 = Yes
+    """
+
     CURRENT_COMBO = dword(0x36c3c8)
     """
     [32-bit] Current Combo
     """
 
+    PAUSED = dword(0x36c448)
+    """
+    [32-bit] Paused
+    0x00 = No
+    0x01 = Paused
+    """
+
     CURRENT_STAGE_ID = dword(0x36c614)
     """
     [32-bit] Current Stage ID
+    0x00 = Stage 01 Turba Occupied Zone
+    0x01 = Stage 02 Nayarseri City
+    0x02 = Stage 03 Legacy of the Exceeders
+    0x03 = Stage 04 Giant Observatory
+    0x04 = Stage 05 Jedda's Laboratory
+    0x05 = Stage 06 Underground Science City
+    0x06 = Stage 07 Ragnarok Ruins
+    0x07 = Stage 08 Elm Air Transport Flight
+    0x08 = Stage 09 Ruins of Sur
+    0x09 = Stage 10 Collapsing Ruins of Sur
+    0x0a = Stage 11 Antimatter Storage
+    0x0b = Stage 12 Omega Base
+    0x0c = Stage 13 Snowbound Agora Valley
+    0x0d = Stage 14 Agora Valley Rift
+    0x0e = Stage 15 Mount Atna Comm Tower
+    0x0f = Stage 16 Skies over Atna City
+    0x10 = Stage 17 Erupting Elzrem
+    0x11 = Stage 18 Inside Elzrem
+    0x12 = Stage 19 Egg of the Gods
+    0x13 = Training 1/2/3
+    0x14 = Turba Occupied Zone Time Attack
+    0x15 = Ruins of Sur Time Attack
+    0x16 = Collapsing Ruins of Sur Time Attack
+    0x17 = Antimatter Storage Time Attack
+    0x18 = Erupting Elzrem Time Attack
+    0x19 = Turba Occupied Zone Combo Attack
+    0x1a = Mount Atna Comm Tower Combo Attack
+    0x1b = Egg of the Gods Combo Attack
     """
 
     ENEMY_RANK_VALUE = dword(0x36c630)
@@ -261,6 +346,18 @@ class Memory:
     GAME_TIMER = dword(0x36c830)
     """
     [32-bit] Game Timer
+    """
+
+    MENU_FLOW_CONTROLLER = dword(0x36d454)
+    """
+    [32-bit] Menu Flow Controller
+    0x01 = Sony Logo
+    0x02 = Alvion FMV
+    0x03 = Title Screen Transition
+    0x04 = Title Screen
+    0x05 = Main Menu Transition
+    0x06 = Main Menu
+    0x0e = Start Demo Cutscene (DIGEST03.PSS / DIGEST04.PSS)
     """
 
     TOTAL_STAGE_1_RANK = byte(0x39b520)
@@ -481,6 +578,38 @@ class Memory:
     0x03 = C
     0x04 = D
     0x05 = E
+    """
+
+    MENU_STATE = dword(0x39c118)
+    """
+    [32-bit] Menu State
+    // technically a pointer, points to a 32 byte struct containing current menu info (cursor position, last input, up/down register, animation state)
+    // completely static; always points to static addresses
+    // when in FMV, lingers to previous menu, check $003adec8 for last loaded FMV, $003542f4 for FMV state
+    0x00000000 = Ingame
+    0x002fe270 = Main Menu
+    0x002fe280 = Options Menu
+    0x002fe2c0 = Extra Menu
+    0x002fe2d0 = Training Menu
+    0x002fe2b0 = Save Menu (same on result screen & main menu)
+    0x002fe300 = Time Attack
+    0x002fe310 = Combo Attack
+    0x002fe350 = End Screen
+    """
+
+    LAST_LOADED_PACK = (0x3adec8)
+    """
+    [ASCII 14 bytes] Last loaded PACK
+    OPENING.PSS = Opening FMV
+    ALVNCHMV.PSS = Boot Credits
+    DIGEST4.PSS = Title Screen Opening (Demo 1)
+    DIGEST3.PSS = Title Screen Opening (Demo 2)
+    TUA01.PSS = Tutorial 01
+    TUA02.PSS = Tutorial 02
+    ENDING.PSS = Ending FMV
+    STAFF.PSS = Staff Credits
+    HFOLDER1.FLD = On Boot, has initial logo texture
+
     """
 
     START_OF_DYNAMIC_MEMORY = (0x3b0e88)
