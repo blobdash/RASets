@@ -594,6 +594,8 @@ class Memory:
     0x002fe2b0 = Save Menu (same on result screen & main menu)
     0x002fe300 = Time Attack
     0x002fe310 = Combo Attack
+    0x002fe330 = Time Attack Result Screen
+    0x002fe340 = Combo Attack Result Screen
     0x002fe350 = End Screen
     """
 

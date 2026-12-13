@@ -87,16 +87,28 @@ class ChainDiveRichPresence(RichPresence):
         self.add_display(Memory.MENU_FLOW_CONTROLLER <= 0x04, f"In the title screen")
         # check for menu ID >
         self.add_display(
-            group(Memory.MENU_STATE >= 0x002fe270, Memory.MENU_STATE <= 0x002fe310),
+            group(Memory.MENU_STATE >= 0x002fe270, Memory.MENU_STATE <= 0x002fe310, Memory.MENU_FLOW_CONTROLLER != 0x0c),
             f"@MenuState({Memory.MENU_STATE})"
         )
         # end screen specific menu
-        self.add_display(
-            Memory.MENU_STATE == 0x002fe350,
-            f"Cleared @Stage({Memory.CURRENT_STAGE_ID}) • @Rank({Memory.TOTAL_RANK_ON_END_SCREEN}) Rank • @Frames({Memory.GAME_TIMER}) • Max Combo @Number({Memory.MAX_COMBO_REACHED})x"
+        self.add_display(Memory.MENU_STATE == 0x002fe350,
+            f"Cleared @Stage({Memory.CURRENT_STAGE_ID}) • @Rank({Memory.TOTAL_RANK_ON_END_SCREEN}) Rank • @Frames({Memory.GAME_TIMER}) • Max Combo @Number({measured(Memory.MAX_COMBO_REACHED - 1)})x"
+        )
+        # TA end screen
+        self.add_display(Memory.MENU_STATE == 0x002fe330,
+            f"Cleared @Stage({Memory.CURRENT_STAGE_ID}) • @Frames({Memory.GAME_TIMER})"
+        )
+        # CA end screen
+        self.add_display(Memory.MENU_STATE == 0x002fe340,
+            f"Cleared @Stage({Memory.CURRENT_STAGE_ID}) • Max Combo @Number({measured(Memory.MAX_COMBO_REACHED - 1)})x"
         )
         # ingame (menuID = 0x0) >
-        self.add_display(Memory.MENU_STATE == 0x00, f"Shark is in @Stage({Memory.CURRENT_STAGE_ID}) • @Number({Memory.PLAYER_HEALTH})HP • @Number({Memory.CURRENT_COMBO})x")
+        self.add_display(group(
+                (Memory.MENU_STATE == 0x00) |
+                (Memory.MENU_STATE == 0x002fe300) | # Time Attack Ingame 
+                (Memory.MENU_STATE == 0x002fe310) # Combo Attack Ingame
+            ), 
+            f"Shark is in @Stage({Memory.CURRENT_STAGE_ID}) • @Number({Memory.PLAYER_HEALTH})HP • @Number({Memory.CURRENT_COMBO})x")
         # default (undocumented menu ID, not in FMV, not in Title Screen/bootup)
         self.add_display(None, "Playing ChainDive")
 

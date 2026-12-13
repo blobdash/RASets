@@ -60,7 +60,9 @@ Lookup:Rank
 Display:
 ?0xX3542f4=1?Watching the @FMV(0xX3adec8)
 ?0xX36d454<=4?In the title screen
-?0xX39c118>=3138160_0xX39c118<=3138320?@MenuState(0xX39c118)
-?0xX39c118=3138384?Cleared @Stage(0xX36c614) • @Rank(0xH2fe807) Rank • @Frames(0xX36c830) • Max Combo @Number(0xX36c640)x
-?0xX39c118=0?Shark is in @Stage(0xX36c614) • @Number(0xX36c6a8)HP • @Number(0xX36c3c8)x
+?0xX39c118>=3138160_0xX39c118<=3138320_0xX36d454!=12?@MenuState(0xX39c118)
+?0xX39c118=3138384?Cleared @Stage(0xX36c614) • @Rank(0xH2fe807) Rank • @Frames(0xX36c830) • Max Combo @Number(B:1_M:0xX36c640)x
+?0xX39c118=3138352?Cleared @Stage(0xX36c614) • @Frames(0xX36c830)
+?0xX39c118=3138368?Cleared @Stage(0xX36c614) • Max Combo @Number(B:1_M:0xX36c640)x
+?O:0xX39c118=0_O:0xX39c118=3138304_0xX39c118=3138320?Shark is in @Stage(0xX36c614) • @Number(0xX36c6a8)HP • @Number(0xX36c3c8)x
 Playing ChainDive
