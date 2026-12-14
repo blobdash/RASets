@@ -165,6 +165,16 @@ class Memory:
     [Float] Player X
     """
 
+    TIME_ATTACK_TIMER_ON_END_SCREEN = dword(0x2fe110)
+    """
+    [32-bit] Time Attack Timer on End Screen
+    """
+
+    COMBO_ATTACK_COMBO_ON_END_SCREEN = dword(0x2fe160)
+    """
+    [32-bit] Combo Attack Combo on End Screen
+    """
+
     ENEMY_RANK_ON_END_SCREEN = byte(0x2fe800)
     """
     [8-bit] Enemy Rank on End Screen

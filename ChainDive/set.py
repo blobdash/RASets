@@ -101,6 +101,38 @@ class ChainDiveSet(AchievementSet):
     def stage_19_clear(self, ach: Achievement):
         ach.add_core(Stages.STAGE_19.cleared())
     
+    @achievement(660309)
+    def stage_01_ta(self, ach: Achievement):
+        ach.add_core(Stages.TA_STAGE_01.cleared(0, 40))
+    
+    @achievement(660310)
+    def stage_02_ta(self, ach: Achievement):
+        ach.add_core(Stages.TA_STAGE_02.cleared(1, 30))
+    
+    @achievement(660311)
+    def stage_03_ta(self, ach: Achievement):
+        ach.add_core(Stages.TA_STAGE_03.cleared(0, 30))
+    
+    @achievement(660312)
+    def stage_04_ta(self, ach: Achievement):
+        ach.add_core(Stages.TA_STAGE_04.cleared(2, 40))
+
+    @achievement(660313)
+    def stage_05_ta(self, ach: Achievement):
+        ach.add_core(Stages.TA_STAGE_05.cleared(1, 15))
+    
+    @achievement(660322)
+    def stage_01_ca(self, ach: Achievement):
+        ach.add_core(Stages.CA_STAGE_01.cleared(50))
+    
+    @achievement(660323)
+    def stage_02_ca(self, ach: Achievement):
+        ach.add_core(Stages.CA_STAGE_02.cleared(40))
+    
+    @achievement(660324)
+    def stage_03_ca(self, ach: Achievement):
+        ach.add_core(Stages.CA_STAGE_03.cleared(50))
+    
     @achievement(660250)
     def stage_01_A(self, ach: Achievement):
         ach.add_core(Stages.STAGE_01.cleared(Rank.A))
@@ -177,6 +209,114 @@ class ChainDiveSet(AchievementSet):
     def stage_19_A(self, ach: Achievement):
         ach.add_core(Stages.STAGE_19.cleared(Rank.A))
 
+    @leaderboard(181127)
+    def stage_01_lb(self, lb: Leaderboard):
+        Stages.STAGE_01.lb_time(lb)
+    
+    @leaderboard(181128)
+    def stage_02_lb(self, lb: Leaderboard):
+        Stages.STAGE_02.lb_time(lb)
+    
+    @leaderboard(181129)
+    def stage_03_lb(self, lb: Leaderboard):
+        Stages.STAGE_03.lb_time(lb)
+    
+    @leaderboard(181130)
+    def stage_04_lb(self, lb: Leaderboard):
+        Stages.STAGE_04.lb_time(lb)
+    
+    @leaderboard(181131)
+    def stage_05_lb(self, lb: Leaderboard):
+        Stages.STAGE_05.lb_time(lb)
+    
+    @leaderboard(181132)
+    def stage_06_lb(self, lb: Leaderboard):
+        Stages.STAGE_06.lb_time(lb)
+    
+    @leaderboard(181133)
+    def stage_07_lb(self, lb: Leaderboard):
+        Stages.STAGE_07.lb_time(lb)
+    
+    @leaderboard(181134)
+    def stage_08_lb(self, lb: Leaderboard):
+        Stages.STAGE_08.lb_time(lb)
+    
+    @leaderboard(181135)
+    def stage_09_lb(self, lb: Leaderboard):
+        Stages.STAGE_09.lb_time(lb)
+    
+    @leaderboard(181136)
+    def stage_10_lb(self, lb: Leaderboard):
+        Stages.STAGE_10.lb_time(lb)
+    
+    @leaderboard(181137)
+    def stage_11_lb(self, lb: Leaderboard):
+        Stages.STAGE_11.lb_time(lb)
+    
+    @leaderboard(181138)
+    def stage_12_lb(self, lb: Leaderboard):
+        Stages.STAGE_12.lb_time(lb)
+    
+    @leaderboard(181139)
+    def stage_13_lb(self, lb: Leaderboard):
+        Stages.STAGE_13.lb_time(lb)
+    
+    @leaderboard(181140)
+    def stage_14_lb(self, lb: Leaderboard):
+        Stages.STAGE_14.lb_time(lb)
+    
+    @leaderboard(181141)
+    def stage_15_lb(self, lb: Leaderboard):
+        Stages.STAGE_15.lb_time(lb)
+    
+    @leaderboard(181142)
+    def stage_16_lb(self, lb: Leaderboard):
+        Stages.STAGE_16.lb_time(lb)
+    
+    @leaderboard(181143)
+    def stage_17_lb(self, lb: Leaderboard):
+        Stages.STAGE_17.lb_time(lb)
+    
+    @leaderboard(181144)
+    def stage_18_lb(self, lb: Leaderboard):
+        Stages.STAGE_18.lb_time(lb)
+    
+    @leaderboard(181145)
+    def stage_19_lb(self, lb: Leaderboard):
+        Stages.STAGE_19.lb_time(lb)
+    
+    @leaderboard(181146)
+    def stage_01_ta_lb(self, lb: Leaderboard):
+        Stages.TA_STAGE_01.lb_ta(lb)
+    
+    @leaderboard(181147)
+    def stage_02_ta_lb(self, lb: Leaderboard):
+        Stages.TA_STAGE_02.lb_ta(lb)
+    
+    @leaderboard(181148)
+    def stage_03_ta_lb(self, lb: Leaderboard):
+        Stages.TA_STAGE_03.lb_ta(lb)
+    
+    @leaderboard(181149)
+    def stage_04_ta_lb(self, lb: Leaderboard):
+        Stages.TA_STAGE_04.lb_ta(lb)
+    
+    @leaderboard(181150)
+    def stage_05_ta_lb(self, lb: Leaderboard):
+        Stages.TA_STAGE_05.lb_ta(lb)
+    
+    @leaderboard(181151)
+    def stage_01_ca_lb(self, lb: Leaderboard):
+        Stages.CA_STAGE_01.lb_ca(lb)
+    
+    @leaderboard(181152)
+    def stage_02_ca_lb(self, lb: Leaderboard):
+        Stages.CA_STAGE_02.lb_ca(lb)
+    
+    @leaderboard(181153)
+    def stage_03_ca_lb(self, lb: Leaderboard):
+        Stages.CA_STAGE_03.lb_ca(lb)
+    
 # Subset - S Ranks
 
 @achievement_set(

@@ -19,6 +19,14 @@ ChainDive
 660247:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=16":"Fire Hazard":"Clear Erupting Elzrem":::progression:blobdash:5:::::00000
 660248:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=17":"stage_18_clear":"Clear Inside Elzrem":::progression:blobdash:10:::::00000
 660249:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=18":"Become As Gods":"Clear Egg of the Gods":::win_condition:blobdash:10:::::00000
+660309:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._T:d0xX2fe110!=0xX2fe110_0xX36c614=20_0xX36c830<=2400":"stage_01_ta":"Clear Turba Occupied Zone in Time Attack mode in under 40 seconds"::::blobdash:5:::::00000
+660310:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._T:d0xX2fe110!=0xX2fe110_0xX36c614=21_0xX36c830<=5400":"stage_02_ta":"Clear Ruins of Sur in Time Attack Mode in under 1 minute and 30 seconds"::::blobdash:10:::::00000
+660311:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._T:d0xX2fe110!=0xX2fe110_0xX36c614=22_0xX36c830<=1800":"stage_03_ta":"Clear Collapsing Ruins of Sur in Time Attack Mode in under 30 seconds"::::blobdash:10:::::00000
+660312:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._T:d0xX2fe110!=0xX2fe110_0xX36c614=23_0xX36c830<=9600":"stage_04_ta":"Clear Antimatter Storage in Time Attack Mode in under 2 minute and 40 seconds"::::blobdash:25:::::00000
+660313:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._T:d0xX2fe110!=0xX2fe110_0xX36c614=24_0xX36c830<=4500":"stage_05_ta":"Clear Erupting Elzrem in Time Attack Mode in under 1 minute and 15 seconds"::::blobdash:10:::::00000
+660322:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._d0xX2fe160!=0xX2fe160_0xX36c614=25_0xX2fe160>=51":"stage_01_ca":"Achieve a combo of 50 in Turba Occupied Zone in Combo Attack Mode"::::blobdash:10:::::00000
+660323:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._d0xX2fe160!=0xX2fe160_0xX36c614=26_0xX2fe160>=41":"stage_02_ca":"Achieve a combo of 40 in Mount Atna Comm Tower in Combo Attack Mode"::::blobdash:10:::::00000
+660324:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._d0xX2fe160!=0xX2fe160_0xX36c614=27_0xX2fe160>=51":"stage_03_ca":"Achieve a combo of 50 in Egg of the Gods in Combo Attack Mode"::::blobdash:10:::::00000
 660250:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=0_d0xH39b520=3_0xH39b520<=1_0xH2fe807<=1":"Turba Destruction":"Clear Turba Occupied Zone with a Total Rank of A or better":::missable:blobdash:3:::::00000
 660251:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=1_d0xH39b521=3_0xH39b521<=1_0xH2fe807<=1":"stage_02_A":"Clear Nayarseri City with a Total Rank of A or better":::missable:blobdash:5:::::00000
 660252:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=2_d0xH39b522=3_0xH39b522<=1_0xH2fe807<=1":"stage_03_A":"Clear Legacy of the Exceeders with a Total Rank of A or better":::missable:blobdash:10:::::00000
@@ -27,8 +35,8 @@ ChainDive
 660255:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=5_d0xH39b525=3_0xH39b525<=1_0xH2fe807<=1":"stage_06_A":"Clear Underground Science City with a Total Rank of A or better or better":::missable:blobdash:10:::::00000
 660256:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=6_d0xH39b526=3_0xH39b526<=1_0xH2fe807<=1":"stage_07_A":"Clear Ragnarok Ruins with a Total Rank of A or better":::missable:blobdash:5:::::00000
 660257:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=7_d0xH39b527=3_0xH39b527<=1_0xH2fe807<=1":"stage_08_A":"Clear Elm Air Transport Flight with a Total Rank of A or better":::missable:blobdash:5:::::00000
-660258:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=8_d0xH39b528=3_0xH39b528<=1_0xH2fe807<=1":"stage_09_A":"Clear Ruins of A or betterur with a Total Rank of A or better":::missable:blobdash:5:::::00000
-660259:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=9_d0xH39b529=3_0xH39b529<=1_0xH2fe807<=1":"stage_10_A":"Clear Collapsing Ruins of A or betterur with a Total Rank of A or better":::missable:blobdash:3:::::00000
+660258:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=8_d0xH39b528=3_0xH39b528<=1_0xH2fe807<=1":"stage_09_A":"Clear Ruins of Sur with a Total Rank of A or better":::missable:blobdash:5:::::00000
+660259:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=9_d0xH39b529=3_0xH39b529<=1_0xH2fe807<=1":"stage_10_A":"Clear Collapsing Ruins of Sur with a Total Rank of A or better":::missable:blobdash:3:::::00000
 660260:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=10_d0xH39b52a=3_0xH39b52a<=1_0xH2fe807<=1":"stage_11_A":"Clear Antimatter Storage with a Total Rank of A or better":::missable:blobdash:5:::::00000
 660261:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=11_d0xH39b52b=3_0xH39b52b<=1_0xH2fe807<=1":"stage_12_A":"Clear Omega Base with a Total Rank of A or better":::missable:blobdash:5:::::00000
 660262:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=12_d0xH39b52c=3_0xH39b52c<=1_0xH2fe807<=1":"stage_13_A":"Clear Snowbound Agora Valley with a Total Rank of A or better":::missable:blobdash:5:::::00000
@@ -38,6 +46,33 @@ ChainDive
 660266:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=16_d0xH39b530=3_0xH39b530<=1_0xH2fe807<=1":"stage_17_A":"Clear Erupting Elzrem with a Total Rank of A or better":::missable:blobdash:5:::::00000
 660267:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=17_d0xH39b531=3_0xH39b531<=1_0xH2fe807<=1":"stage_18_A":"Clear Inside Elzrem with a Total Rank of A or better":::missable:blobdash:10:::::00000
 660268:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=18_d0xH39b532=3_0xH39b532<=1_0xH2fe807<=1":"stage_19_A":"Clear Egg of the Gods with a Total Rank of A or better":::missable:blobdash:3:::::00000
+L181127:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=0":"0=1":"1=1":"M:0xX36c830":FRAMES:"Turba Occupied Zone - Story Time Trial":Clear Turba Occupied Zone as fast as possible:1
+L181128:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=1":"0=1":"1=1":"M:0xX36c830":FRAMES:"Nayarseri City - Story Time Trial":Clear Nayarseri City as fast as possible:1
+L181129:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=2":"0=1":"1=1":"M:0xX36c830":FRAMES:"Legacy of the Exceeders - Story Time Trial":Clear Legacy of the Exceeders as fast as possible:1
+L181130:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=3":"0=1":"1=1":"M:0xX36c830":FRAMES:"Giant Observatory - Story Time Trial":Clear Giant Observatory as fast as possible:1
+L181131:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=4":"0=1":"1=1":"M:0xX36c830":FRAMES:"Jedda's Laboratory - Story Time Trial":Clear Jedda's Laboratory as fast as possible:1
+L181132:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=5":"0=1":"1=1":"M:0xX36c830":FRAMES:"Underground Science City - Story Time Trial":Clear Underground Science City as fast as possible:1
+L181133:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=6":"0=1":"1=1":"M:0xX36c830":FRAMES:"Ragnarok Ruins - Story Time Trial":Clear Ragnarok Ruins as fast as possible:1
+L181134:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=7":"0=1":"1=1":"M:0xX36c830":FRAMES:"Elm Air Transport Flight - Story Time Trial":Clear Elm Air Transport Flight as fast as possible:1
+L181135:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=8":"0=1":"1=1":"M:0xX36c830":FRAMES:"Ruins of Sur - Story Time Trial":Clear Ruins of Sur as fast as possible:1
+L181136:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=9":"0=1":"1=1":"M:0xX36c830":FRAMES:"Collapsing Ruins of Sur - Story Time Trial":Clear Collapsing Ruins of Sur as fast as possible:1
+L181137:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=10":"0=1":"1=1":"M:0xX36c830":FRAMES:"Antimatter Storage - Story Time Trial":Clear Antimatter Storage as fast as possible:1
+L181138:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=11":"0=1":"1=1":"M:0xX36c830":FRAMES:"Omega Base - Story Time Trial":Clear Omega Base as fast as possible:1
+L181139:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=12":"0=1":"1=1":"M:0xX36c830":FRAMES:"Snowbound Agora Valley - Story Time Trial":Clear Snowbound Agora Valley as fast as possible:1
+L181140:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=13":"0=1":"1=1":"M:0xX36c830":FRAMES:"Agora Valley Rift - Story Time Trial":Clear Agora Valley Rift as fast as possible:1
+L181141:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=14":"0=1":"1=1":"M:0xX36c830":FRAMES:"Mount Atna Comm Tower - Story Time Trial":Clear Mount Atna Comm Tower as fast as possible:1
+L181142:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=15":"0=1":"1=1":"M:0xX36c830":FRAMES:"Skies over Atna City - Story Time Trial":Clear Skies over Atna City as fast as possible:1
+L181143:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=16":"0=1":"1=1":"M:0xX36c830":FRAMES:"Erupting Elzrem - Story Time Trial":Clear Erupting Elzrem as fast as possible:1
+L181144:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=17":"0=1":"1=1":"M:0xX36c830":FRAMES:"Inside Elzrem - Story Time Trial":Clear Inside Elzrem as fast as possible:1
+L181145:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=18":"0=1":"1=1":"M:0xX36c830":FRAMES:"Egg of the Gods - Story Time Trial":Clear Egg of the Gods as fast as possible:1
+L181146:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._d0xX2fe110!=0xX2fe110_0xX36c614=20":"0=1":"1=1":"M:0xX36c830":FRAMES:"Turba Occupied Zone - Time Attack Mode":Clear Turba Occupied Zone in Time Attack mode as fast as possible:1
+L181147:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._d0xX2fe110!=0xX2fe110_0xX36c614=21":"0=1":"1=1":"M:0xX36c830":FRAMES:"Ruins of Sur - Time Attack Mode":Clear Ruins of Sur in Time Attack Mode as fast as possible:1
+L181148:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._d0xX2fe110!=0xX2fe110_0xX36c614=22":"0=1":"1=1":"M:0xX36c830":FRAMES:"Collapsing Ruins of Sur - Time Attack Mode":Clear Collapsing Ruins of Sur in Time Attack Mode as fast as possible:1
+L181149:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._d0xX2fe110!=0xX2fe110_0xX36c614=23":"0=1":"1=1":"M:0xX36c830":FRAMES:"Antimatter Storage - Time Attack Mode":Clear Antimatter Storage in Time Attack Mode as fast as possible:1
+L181150:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._d0xX2fe110!=0xX2fe110_0xX36c614=24":"0=1":"1=1":"M:0xX36c830":FRAMES:"Erupting Elzrem - Time Attack Mode":Clear Erupting Elzrem in Time Attack Mode as fast as possible:1
+L181151:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._d0xX2fe160!=0xX2fe160_0xX36c614=25":"0=1":"1=1":"A:0xX2fe160_M:1":VALUE:"Turba Occupied Zone - Combo Attack Mode":Achieve the biggest combo in Turba Occupied Zone in Combo Attack Mode:1
+L181152:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._d0xX2fe160!=0xX2fe160_0xX36c614=26":"0=1":"1=1":"A:0xX2fe160_M:1":VALUE:"Mount Atna Comm Tower - Combo Attack Mode":Achieve the biggest combo in Mount Atna Comm Tower in Combo Attack Mode:1
+L181153:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._d0xX2fe160!=0xX2fe160_0xX36c614=27":"0=1":"1=1":"A:0xX2fe160_M:1":VALUE:"Egg of the Gods - Combo Attack Mode":Achieve the biggest combo in Egg of the Gods in Combo Attack Mode:1
 659818|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=0_d0xH39b520=3_0xH39b520=0_0xH2fe807=0":"stage_01_S":"Clear Turba Occupied Zone with a Total Rank of S":::missable:blobdash:25:::::00000
 659819|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=1_d0xH39b521=3_0xH39b521=0_0xH2fe807=0":"stage_02_S":"Clear Nayarseri City with a Total Rank of S":::missable:blobdash:10:::::00000
 659820|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=2_d0xH39b522=3_0xH39b522=0_0xH2fe807=0":"stage_03_S":"Clear Legacy of the Exceeders with a Total Rank of S":::missable:blobdash:25:::::00000
