@@ -9,7 +9,7 @@ achievements = OrderedDict({
         title="""Turba Attacks""",
         description="""Clear Turba Occupied Zone""",
         points=5,
-        badge="00000",
+        badge="753741",
         type=AchievementType.PROGRESSION,
     ),
     660232: Achievement(
@@ -17,7 +17,7 @@ achievements = OrderedDict({
         title="""stage_02_clear""",
         description="""Clear Nayarseri City""",
         points=3,
-        badge="00000",
+        badge="753742",
         type=AchievementType.PROGRESSION,
     ),
     660233: Achievement(
@@ -25,7 +25,7 @@ achievements = OrderedDict({
         title="""stage_03_clear""",
         description="""Clear Legacy of the Exceeders""",
         points=10,
-        badge="00000",
+        badge="753743",
         type=AchievementType.PROGRESSION,
     ),
     660234: Achievement(
@@ -33,7 +33,7 @@ achievements = OrderedDict({
         title="""stage_04_clear""",
         description="""Clear Giant Observatory""",
         points=3,
-        badge="00000",
+        badge="753744",
         type=AchievementType.PROGRESSION,
     ),
     660235: Achievement(
@@ -41,7 +41,7 @@ achievements = OrderedDict({
         title="""stage_05_clear""",
         description="""Clear Jedda's Laboratory""",
         points=2,
-        badge="00000",
+        badge="753866",
         type=AchievementType.PROGRESSION,
     ),
     660236: Achievement(
@@ -49,7 +49,7 @@ achievements = OrderedDict({
         title="""stage_06_clear""",
         description="""Clear Underground Science City""",
         points=5,
-        badge="00000",
+        badge="753867",
         type=AchievementType.PROGRESSION,
     ),
     660237: Achievement(
@@ -57,7 +57,7 @@ achievements = OrderedDict({
         title="""stage_07_clear""",
         description="""Clear Ragnarok Ruins""",
         points=10,
-        badge="00000",
+        badge="753868",
         type=AchievementType.PROGRESSION,
     ),
     660238: Achievement(
@@ -65,7 +65,7 @@ achievements = OrderedDict({
         title="""stage_08_clear""",
         description="""Clear Elm Air Transport Flight""",
         points=5,
-        badge="00000",
+        badge="753869",
         type=AchievementType.PROGRESSION,
     ),
     660239: Achievement(
@@ -73,7 +73,7 @@ achievements = OrderedDict({
         title="""stage_09_clear""",
         description="""Clear Ruins of Sur""",
         points=5,
-        badge="00000",
+        badge="753980",
         type=AchievementType.PROGRESSION,
     ),
     660240: Achievement(
@@ -81,7 +81,7 @@ achievements = OrderedDict({
         title="""stage_10_clear""",
         description="""Clear Collapsing Ruins of Sur""",
         points=5,
-        badge="00000",
+        badge="753981",
         type=AchievementType.PROGRESSION,
     ),
     660241: Achievement(
@@ -89,7 +89,7 @@ achievements = OrderedDict({
         title="""stage_11_clear""",
         description="""Clear Antimatter Storage""",
         points=10,
-        badge="00000",
+        badge="753982",
         type=AchievementType.PROGRESSION,
     ),
     660242: Achievement(
@@ -97,7 +97,7 @@ achievements = OrderedDict({
         title="""stage_12_clear""",
         description="""Clear Omega Base""",
         points=10,
-        badge="00000",
+        badge="753983",
         type=AchievementType.PROGRESSION,
     ),
     660243: Achievement(
@@ -105,7 +105,7 @@ achievements = OrderedDict({
         title="""stage_13_clear""",
         description="""Clear Snowbound Agora Valley""",
         points=5,
-        badge="00000",
+        badge="753984",
         type=AchievementType.PROGRESSION,
     ),
     660244: Achievement(
@@ -113,7 +113,7 @@ achievements = OrderedDict({
         title="""stage_14_clear""",
         description="""Clear Agora Valley Rift""",
         points=3,
-        badge="00000",
+        badge="753985",
         type=AchievementType.PROGRESSION,
     ),
     660245: Achievement(
@@ -121,7 +121,7 @@ achievements = OrderedDict({
         title="""stage_15_clear""",
         description="""Clear Mount Atna Comm Tower""",
         points=5,
-        badge="00000",
+        badge="753986",
         type=AchievementType.PROGRESSION,
     ),
     660246: Achievement(
@@ -129,7 +129,7 @@ achievements = OrderedDict({
         title="""stage_16_clear""",
         description="""Clear Skies over Atna City""",
         points=5,
-        badge="00000",
+        badge="753987",
         type=AchievementType.PROGRESSION,
     ),
     660247: Achievement(
@@ -137,7 +137,7 @@ achievements = OrderedDict({
         title="""Fire Hazard""",
         description="""Clear Erupting Elzrem""",
         points=5,
-        badge="00000",
+        badge="753988",
         type=AchievementType.PROGRESSION,
     ),
     660248: Achievement(
@@ -145,16 +145,47 @@ achievements = OrderedDict({
         title="""stage_18_clear""",
         description="""Clear Inside Elzrem""",
         points=10,
-        badge="00000",
+        badge="753989",
         type=AchievementType.PROGRESSION,
     ),
     660249: Achievement(
         id=660249,
-        title="""Become As Gods""",
+        title="""Become as Gods""",
         description="""Clear Egg of the Gods""",
         points=10,
-        badge="00000",
+        badge="753990",
         type=AchievementType.WIN_CONDITION,
+    ),
+    661206: Achievement(
+        id=661206,
+        title="""Surely There's Another Ending""",
+        description="""Clear the game a second time and unlock Combo Attack Mode""",
+        points=10,
+        badge="00000",
+    ),
+    661207: Achievement(
+        id=661207,
+        title="""Who Needs Superpowers""",
+        description="""Clear Turba Occupied Zone without using the Time Freeze mechanic""",
+        points=5,
+        badge="00000",
+        type=AchievementType.MISSABLE,
+    ),
+    661208: Achievement(
+        id=661208,
+        title="""Difficult Manoeuvering""",
+        description="""Clear Skies over Atna City without using the Time Freeze mechanic""",
+        points=10,
+        badge="00000",
+        type=AchievementType.MISSABLE,
+    ),
+    661209: Achievement(
+        id=661209,
+        title="""Fistfight in a Volcano""",
+        description="""Clear Inside Elzrem without using the Time Freeze mechanic""",
+        points=25,
+        badge="00000",
+        type=AchievementType.MISSABLE,
     ),
     660309: Achievement(
         id=660309,
@@ -217,7 +248,7 @@ achievements = OrderedDict({
         title="""Turba Destruction""",
         description="""Clear Turba Occupied Zone with a Total Rank of A or better""",
         points=3,
-        badge="00000",
+        badge="753745",
         type=AchievementType.MISSABLE,
     ),
     660251: Achievement(
@@ -225,7 +256,7 @@ achievements = OrderedDict({
         title="""stage_02_A""",
         description="""Clear Nayarseri City with a Total Rank of A or better""",
         points=5,
-        badge="00000",
+        badge="753746",
         type=AchievementType.MISSABLE,
     ),
     660252: Achievement(
@@ -233,7 +264,7 @@ achievements = OrderedDict({
         title="""stage_03_A""",
         description="""Clear Legacy of the Exceeders with a Total Rank of A or better""",
         points=10,
-        badge="00000",
+        badge="753747",
         type=AchievementType.MISSABLE,
     ),
     660253: Achievement(
@@ -241,7 +272,7 @@ achievements = OrderedDict({
         title="""stage_04_A""",
         description="""Clear Giant Observatory with a Total Rank of A or better""",
         points=5,
-        badge="00000",
+        badge="753748",
         type=AchievementType.MISSABLE,
     ),
     660254: Achievement(
@@ -249,7 +280,7 @@ achievements = OrderedDict({
         title="""stage_05_A""",
         description="""Clear Jedda's Laboratory with a Total Rank of A or better""",
         points=2,
-        badge="00000",
+        badge="753870",
         type=AchievementType.MISSABLE,
     ),
     660255: Achievement(
@@ -257,7 +288,7 @@ achievements = OrderedDict({
         title="""stage_06_A""",
         description="""Clear Underground Science City with a Total Rank of A or better or better""",
         points=10,
-        badge="00000",
+        badge="753871",
         type=AchievementType.MISSABLE,
     ),
     660256: Achievement(
@@ -265,7 +296,7 @@ achievements = OrderedDict({
         title="""stage_07_A""",
         description="""Clear Ragnarok Ruins with a Total Rank of A or better""",
         points=5,
-        badge="00000",
+        badge="753872",
         type=AchievementType.MISSABLE,
     ),
     660257: Achievement(
@@ -273,7 +304,7 @@ achievements = OrderedDict({
         title="""stage_08_A""",
         description="""Clear Elm Air Transport Flight with a Total Rank of A or better""",
         points=5,
-        badge="00000",
+        badge="753873",
         type=AchievementType.MISSABLE,
     ),
     660258: Achievement(
@@ -281,7 +312,7 @@ achievements = OrderedDict({
         title="""stage_09_A""",
         description="""Clear Ruins of Sur with a Total Rank of A or better""",
         points=5,
-        badge="00000",
+        badge="753991",
         type=AchievementType.MISSABLE,
     ),
     660259: Achievement(
@@ -289,7 +320,7 @@ achievements = OrderedDict({
         title="""stage_10_A""",
         description="""Clear Collapsing Ruins of Sur with a Total Rank of A or better""",
         points=3,
-        badge="00000",
+        badge="753992",
         type=AchievementType.MISSABLE,
     ),
     660260: Achievement(
@@ -297,7 +328,7 @@ achievements = OrderedDict({
         title="""stage_11_A""",
         description="""Clear Antimatter Storage with a Total Rank of A or better""",
         points=5,
-        badge="00000",
+        badge="753993",
         type=AchievementType.MISSABLE,
     ),
     660261: Achievement(
@@ -305,7 +336,7 @@ achievements = OrderedDict({
         title="""stage_12_A""",
         description="""Clear Omega Base with a Total Rank of A or better""",
         points=5,
-        badge="00000",
+        badge="753994",
         type=AchievementType.MISSABLE,
     ),
     660262: Achievement(
@@ -313,7 +344,7 @@ achievements = OrderedDict({
         title="""stage_13_A""",
         description="""Clear Snowbound Agora Valley with a Total Rank of A or better""",
         points=5,
-        badge="00000",
+        badge="753995",
         type=AchievementType.MISSABLE,
     ),
     660263: Achievement(
@@ -321,7 +352,7 @@ achievements = OrderedDict({
         title="""stage_14_A""",
         description="""Clear Agora Valley Rift with a Total Rank of A or better""",
         points=3,
-        badge="00000",
+        badge="753996",
         type=AchievementType.MISSABLE,
     ),
     660264: Achievement(
@@ -329,7 +360,7 @@ achievements = OrderedDict({
         title="""stage_15_A""",
         description="""Clear Mount Atna Comm Tower with a Total Rank of A or better""",
         points=5,
-        badge="00000",
+        badge="753997",
         type=AchievementType.MISSABLE,
     ),
     660265: Achievement(
@@ -337,7 +368,7 @@ achievements = OrderedDict({
         title="""stage_16_A""",
         description="""Clear Skies over Atna City with a Total Rank of A or better""",
         points=5,
-        badge="00000",
+        badge="753998",
         type=AchievementType.MISSABLE,
     ),
     660266: Achievement(
@@ -345,7 +376,7 @@ achievements = OrderedDict({
         title="""stage_17_A""",
         description="""Clear Erupting Elzrem with a Total Rank of A or better""",
         points=5,
-        badge="00000",
+        badge="753999",
         type=AchievementType.MISSABLE,
     ),
     660267: Achievement(
@@ -353,7 +384,7 @@ achievements = OrderedDict({
         title="""stage_18_A""",
         description="""Clear Inside Elzrem with a Total Rank of A or better""",
         points=10,
-        badge="00000",
+        badge="754000",
         type=AchievementType.MISSABLE,
     ),
     660268: Achievement(
@@ -361,7 +392,7 @@ achievements = OrderedDict({
         title="""stage_19_A""",
         description="""Clear Egg of the Gods with a Total Rank of A or better""",
         points=3,
-        badge="00000",
+        badge="754001",
         type=AchievementType.MISSABLE,
     ),
 })

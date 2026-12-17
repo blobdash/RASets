@@ -147,6 +147,12 @@ def end_screen():
         Memory.MENU_STATE == 0x002fe350
     )
 
+def end_screen_trigger():
+    return group(
+        trigger(delta(Memory.MENU_STATE) == 0x00),
+        trigger(Memory.MENU_STATE == 0x002fe350)
+    )
+
 def ta_end_screen():
     return group(
         reset_next_if(Memory.MENU_FLOW_CONTROLLER == 0x06),
@@ -169,6 +175,28 @@ def ca_end_screen():
         and_next(delta(Memory.MENU_FLOW_CONTROLLER) == 0x0b),
         (Memory.MENU_FLOW_CONTROLLER == 0x0c).with_hits(1),
         delta(Memory.COMBO_ATTACK_COMBO_ON_END_SCREEN) != Memory.COMBO_ATTACK_COMBO_ON_END_SCREEN
+    )
+
+def unlock_ca():
+    return group(
+        delta(Memory.COMBO_ATTACK_UNLOCKED) == 0x00,
+        Memory.COMBO_ATTACK_UNLOCKED == 0x01,
+        delta(Memory.NUMBER_OF_GAME_CLEARS) == 0x01,
+        Memory.NUMBER_OF_GAME_CLEARS == 0x02,
+        Memory.MENU_STATE == 0x00,
+        Memory.MENU_FLOW_CONTROLLER == 0x0e
+    )
+
+def no_time_freeze(stage: Stage):
+    return group(
+        # reset on return to main menu
+        # checkpoint hits if in right level, ingame and on first timer frame
+        reset_next_if(Memory.MENU_STATE == 0x002fe270),
+        and_next(Memory.CURRENT_STAGE_ID == stage.STAGEID),
+        and_next(Memory.GAME_TIMER == 0x01),
+        (Memory.MENU_FLOW_CONTROLLER == 0x0c).with_hits(1),
+        end_screen_trigger(),
+        reset_if(Memory.TIME_FREEZE_REGISTER == 0x01)
     )
 
 def frames(min: int, seconds: int):

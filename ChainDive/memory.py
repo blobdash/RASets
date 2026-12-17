@@ -348,6 +348,16 @@ class Memory:
     0x01 = Double Jump Available
     """
 
+    TIME_FREEZE_REGISTER = byte(0x36c6f5)
+    """
+    [8-bit] Time Freeze Register
+    0x00 = Not inside Time Freeze
+    0x01 = Inside Time Freeze
+    // Flipping during a time freeze will stop the time freeze
+    // Freezing will cause Shark to get stuck at the end of the time freeze dashes
+    // Flipping outside of a time freeze gets Shark stuck (no controls)
+    """
+
     INVINCIBILITY_FRAMES = dword(0x36c788)
     """
     [32-bit] Invincibility Frames
@@ -367,7 +377,7 @@ class Memory:
     0x04 = Title Screen
     0x05 = Main Menu Transition
     0x06 = Main Menu
-    0x0e = Start Demo Cutscene (DIGEST03.PSS / DIGEST04.PSS)
+    0x0e = Start Demo Cutscene (DIGEST03.PSS / DIGEST04.PSS), Ending/Staff Trigger
     """
 
     TOTAL_STAGE_1_RANK = byte(0x39b520)

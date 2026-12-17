@@ -101,6 +101,22 @@ class ChainDiveSet(AchievementSet):
     def stage_19_clear(self, ach: Achievement):
         ach.add_core(Stages.STAGE_19.cleared())
     
+    @achievement(661206)
+    def combo_attack_unlock(self, ach: Achievement):
+        ach.add_core(unlock_ca())
+    
+    @achievement(661207)
+    def stage01_notimefreeze(self, ach: Achievement):
+        ach.add_core(no_time_freeze(Stages.STAGE_01))
+    
+    @achievement(661208)
+    def stage16_notimefreeze(self, ach: Achievement):
+        ach.add_core(no_time_freeze(Stages.STAGE_16))
+
+    @achievement(661209)
+    def stage18_notimefreeze(self, ach: Achievement):
+        ach.add_core(no_time_freeze(Stages.STAGE_18))
+    
     @achievement(660309)
     def stage_01_ta(self, ach: Achievement):
         ach.add_core(Stages.TA_STAGE_01.cleared(0, 40))
