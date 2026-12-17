@@ -141,6 +141,14 @@ def is_ingame():
         (Memory.MENU_STATE == 0x00)
     )
 
+def level_checkpoint(stage: Stage):
+    return group(
+        reset_next_if(Memory.MENU_STATE == 0x002fe270),
+        and_next(Memory.CURRENT_STAGE_ID == stage.STAGEID),
+        and_next(Memory.GAME_TIMER == 0x01),
+        (Memory.MENU_FLOW_CONTROLLER == 0x0c).with_hits(1),
+    )
+
 def end_screen():
     return group(
         delta(Memory.MENU_STATE) == 0x00,
@@ -189,14 +197,72 @@ def unlock_ca():
 
 def no_time_freeze(stage: Stage):
     return group(
-        # reset on return to main menu
-        # checkpoint hits if in right level, ingame and on first timer frame
-        reset_next_if(Memory.MENU_STATE == 0x002fe270),
-        and_next(Memory.CURRENT_STAGE_ID == stage.STAGEID),
-        and_next(Memory.GAME_TIMER == 0x01),
-        (Memory.MENU_FLOW_CONTROLLER == 0x0c).with_hits(1),
+        level_checkpoint(stage),
         end_screen_trigger(),
         reset_if(Memory.TIME_FREEZE_REGISTER == 0x01)
+    )
+
+def time_trial(stage: Stage, min: int, seconds: int):
+    return group(
+        level_checkpoint(stage),
+        end_screen_trigger(),
+        reset_if(Memory.GAME_TIMER > frames(min, seconds))
+    )
+
+def nohit(stage: Stage, permitted_dmg: int = 0):
+    return group(
+        level_checkpoint(stage),
+        end_screen_trigger(),
+        reset_if(Memory.DAMAGE_TAKEN_IN_LEVEL > permitted_dmg)
+    )
+
+def allhelihp(stage: Stage):
+    return group(
+        level_checkpoint(stage),
+        end_screen_trigger(),
+        Memory.RESCUE_HP_1 == 700,
+        Memory.RESCUE_HP_2 == 700,
+        Memory.RESCUE_HP_3 == 700,
+        Memory.RESCUE_HP_4 == 700
+    )
+
+def nodrop(stage: Stage):
+    return group(
+        level_checkpoint(stage),
+        end_screen_trigger(),
+        reset_if(Memory.PICKUP_STATE != 0x02)
+    )
+
+def princessnodmg(stage: Stage):
+    return group(
+        level_checkpoint(stage),
+        end_screen_trigger(),
+        Memory.RESCUE_HP_HUMAN_1 == 100
+    )
+
+def arakinaiora_nodmg(stage: Stage):
+    return group(
+        level_checkpoint(stage),
+        end_screen_trigger(),
+        Memory.RESCUE_HP_HUMAN_1 == 100,
+        Memory.RESCUE_HP_HUMAN_2 == 100
+    )
+
+def combochallenge(stage: Stage, combo: int):
+    return group(
+        Memory.CURRENT_STAGE_ID == stage.STAGEID,
+        Memory.GAME_TIMER > 0x00,
+        Memory.MENU_FLOW_CONTROLLER == 0x0c,
+        delta(Memory.CURRENT_COMBO) == combo - 1,
+        Memory.CURRENT_COMBO == combo
+    )
+
+def floorislava(stage: Stage):
+    return group(
+        level_checkpoint(stage),
+        end_screen_trigger(),
+        and_next(delta(Memory.GROUNDED) == 0x01),
+        reset_if(Memory.GROUNDED == 0x00).with_hits(2)
     )
 
 def frames(min: int, seconds: int):

@@ -109,9 +109,53 @@ class ChainDiveSet(AchievementSet):
     def stage01_notimefreeze(self, ach: Achievement):
         ach.add_core(no_time_freeze(Stages.STAGE_01))
     
+    @achievement(661214)
+    def stage02_tt(self, ach: Achievement):
+        ach.add_core(time_trial(Stages.STAGE_02, 1, 40))
+    
+    @achievement(661215)
+    def stage04_nohit(self, ach: Achievement):
+        ach.add_core(nohit(Stages.STAGE_04))
+
+    @achievement(661216)
+    def stage06_nohelidmg(self, ach: Achievement):
+        ach.add_core(allhelihp(Stages.STAGE_06))
+    
+    @achievement(661217)
+    def stage07_combochallenge(self, ach: Achievement):
+        ach.add_core(combochallenge(Stages.STAGE_07, 50))
+    
+    @achievement(661218)
+    def stage09_tt(self, ach: Achievement):
+        ach.add_core(time_trial(Stages.STAGE_09, 2, 0))
+    
+    @achievement(661219)
+    def stage10_nodrop(self, ach: Achievement):
+        ach.add_core(nodrop(Stages.STAGE_10))
+    
+    @achievement(661220)
+    def stage11_floorislava(self, ach: Achievement):
+        ach.add_core(floorislava(Stages.STAGE_11))
+    
+    @achievement(661221)
+    def stage12_damageRankS(self, ach: Achievement):
+        ach.add_core(nohit(Stages.STAGE_12, 20))
+    
+    @achievement(661222)
+    def stage13_noprincessdmg(self, ach: Achievement):
+        ach.add_core(princessnodmg(Stages.STAGE_13))
+
+    @achievement(661253)
+    def stage15_rescueRankS(self, ach: Achievement):
+        ach.add_core(arakinaiora_nodmg(Stages.STAGE_15))
+
     @achievement(661208)
     def stage16_notimefreeze(self, ach: Achievement):
         ach.add_core(no_time_freeze(Stages.STAGE_16))
+
+    @achievement(661223)
+    def stage17_damageRankS(self, ach: Achievement):
+        ach.add_core(nohit(Stages.STAGE_17, 10))
 
     @achievement(661209)
     def stage18_notimefreeze(self, ach: Achievement):

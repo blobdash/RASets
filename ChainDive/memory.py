@@ -363,6 +363,16 @@ class Memory:
     [32-bit] Invincibility Frames
     """
 
+    PICKUP_STATE = byte(0x36c7b0)
+    """
+    [8-bit] Pickup State
+    0x00 = Nothing (manual drop)
+    0x01 = Nothing (dropped by hit)
+    0x02 = Holding Something
+    // while holding, prevents swinging chain, can't regrab
+    // flipping while not grabbing prevents grabs/swinging
+    """
+
     GAME_TIMER = dword(0x36c830)
     """
     [32-bit] Game Timer
