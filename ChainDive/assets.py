@@ -320,7 +320,7 @@ achievements = OrderedDict({
     660323: Achievement(
         id=660323,
         title="""stage_02_ca""",
-        description="""Achieve a combo of 40 in Mount Atna Comm Tower in Combo Attack Mode""",
+        description="""Achieve a combo of 25 in Mount Atna Comm Tower in Combo Attack Mode""",
         points=10,
         badge="755030",
     ),

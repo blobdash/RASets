@@ -165,14 +165,44 @@ class Memory:
     [Float] Player X
     """
 
-    TIME_ATTACK_TIMER_ON_END_SCREEN = dword(0x2fe110)
+    TIME_ATTACK_TIMER_ON_END_SCREEN_STAGE_01 = dword(0x2fe110)
     """
-    [32-bit] Time Attack Timer on End Screen
+    [32-bit] Time Attack Timer on End Screen Stage 01
     """
 
-    COMBO_ATTACK_COMBO_ON_END_SCREEN = dword(0x2fe160)
+    TIME_ATTACK_TIMER_ON_END_SCREEN_STAGE_02 = dword(0x2fe120)
     """
-    [32-bit] Combo Attack Combo on End Screen
+    [32-bit] Time Attack Timer on End Screen Stage 02
+    """
+
+    TIME_ATTACK_TIMER_ON_END_SCREEN_STAGE_03 = dword(0x2fe130)
+    """
+    [32-bit] Time Attack Timer on End Screen Stage 03
+    """
+
+    TIME_ATTACK_TIMER_ON_END_SCREEN_STAGE_04 = dword(0x2fe140)
+    """
+    [32-bit] Time Attack Timer on End Screen Stage 04
+    """
+
+    TIME_ATTACK_TIMER_ON_END_SCREEN_STAGE_05 = dword(0x2fe150)
+    """
+    [32-bit] Time Attack Timer on End Screen Stage 05
+    """
+
+    COMBO_ATTACK_COMBO_ON_END_SCREEN_STAGE_01 = dword(0x2fe160)
+    """
+    [32-bit] Combo Attack Combo on End Screen Stage 01
+    """
+
+    COMBO_ATTACK_COMBO_ON_END_SCREEN_STAGE_02 = dword(0x2fe170)
+    """
+    [32-bit] Combo Attack Combo on End Screen Stage 02
+    """
+
+    COMBO_ATTACK_COMBO_ON_END_SCREEN_STAGE_03 = dword(0x2fe180)
+    """
+    [32-bit] Combo Attack Combo on End Screen Stage 03
     """
 
     ENEMY_RANK_ON_END_SCREEN = byte(0x2fe800)

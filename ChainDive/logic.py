@@ -56,14 +56,16 @@ class Stage:
 class TAStage:
     STAGEID: int
     SAVEDATA_REC: MemoryValue
+    END_SCREEN: MemoryValue
 
-    def __init__(self, STAGEID, SAVEDATA_REC) -> None:
+    def __init__(self, STAGEID, SAVEDATA_REC, END_SCREEN) -> None:
         self.STAGEID = STAGEID
         self.SAVEDATA_RANK = SAVEDATA_REC
+        self.END_SCREEN = END_SCREEN
 
     def cleared(self, minutes: int, seconds: int):
         return group(
-            ta_end_screen_trigger(),
+            ta_end_screen_trigger(self),
             Memory.CURRENT_STAGE_ID == self.STAGEID,
             Memory.GAME_TIMER <= frames(minutes, seconds)
         )
@@ -72,7 +74,7 @@ class TAStage:
         lb.lower_is_better = True
         lb.format = LeaderboardFormat.FRAMES
         lb.add_start(group(
-            ta_end_screen(),
+            ta_end_screen(self),
             Memory.CURRENT_STAGE_ID == self.STAGEID
         ))
         lb.add_submit(always_true())
@@ -82,28 +84,30 @@ class TAStage:
 class CAStage:
     STAGEID: int
     SAVEDATA_REC: MemoryValue
+    END_SCREEN: MemoryValue
 
-    def __init__(self, STAGEID, SAVEDATA_REC) -> None:
+    def __init__(self, STAGEID, SAVEDATA_REC, END_SCREEN) -> None:
         self.STAGEID = STAGEID
         self.SAVEDATA_RANK = SAVEDATA_REC
+        self.END_SCREEN = END_SCREEN
     
     def cleared(self, reqcombo: int):
         return group(
-            ca_end_screen(),
+            ca_end_screen(self),
             Memory.CURRENT_STAGE_ID == self.STAGEID,
-            Memory.COMBO_ATTACK_COMBO_ON_END_SCREEN >= reqcombo + 1
+            self.END_SCREEN >= reqcombo
         )
     
     def lb_ca(self, lb: Leaderboard):
-        lb.lower_is_better = True
+        lb.lower_is_better = False
         lb.format = LeaderboardFormat.VALUE
         lb.add_start(group(
-            ca_end_screen(),
+            ca_end_screen(self),
             Memory.CURRENT_STAGE_ID == self.STAGEID
         ))
         lb.add_submit(always_true())
         lb.add_cancel(always_false())
-        lb.add_value(measured(Memory.COMBO_ATTACK_COMBO_ON_END_SCREEN + 1))
+        lb.add_value(measured(self.END_SCREEN))
 
 class Stages:
     STAGE_01 = Stage(0x00, Memory.TOTAL_STAGE_1_RANK)
@@ -125,14 +129,14 @@ class Stages:
     STAGE_17 = Stage(0x10, Memory.TOTAL_STAGE_17_RANK)
     STAGE_18 = Stage(0x11, Memory.TOTAL_STAGE_18_RANK)
     STAGE_19 = Stage(0x12, Memory.TOTAL_STAGE_19_RANK)
-    TA_STAGE_01 = TAStage(0x14, Memory.STAGE_01_TA_RECORD)
-    TA_STAGE_02 = TAStage(0x15, Memory.STAGE_02_TA_RECORD)
-    TA_STAGE_03 = TAStage(0x16, Memory.STAGE_03_TA_RECORD)
-    TA_STAGE_04 = TAStage(0x17, Memory.STAGE_04_TA_RECORD)
-    TA_STAGE_05 = TAStage(0x18, Memory.STAGE_05_TA_RECORD)
-    CA_STAGE_01 = CAStage(0x19, Memory.STAGE_01_TA_RECORD)
-    CA_STAGE_02 = CAStage(0x1a, Memory.STAGE_02_TA_RECORD)
-    CA_STAGE_03 = CAStage(0x1b, Memory.STAGE_03_TA_RECORD)
+    TA_STAGE_01 = TAStage(0x14, Memory.STAGE_01_TA_RECORD, Memory.TIME_ATTACK_TIMER_ON_END_SCREEN_STAGE_01)
+    TA_STAGE_02 = TAStage(0x15, Memory.STAGE_02_TA_RECORD, Memory.TIME_ATTACK_TIMER_ON_END_SCREEN_STAGE_02)
+    TA_STAGE_03 = TAStage(0x16, Memory.STAGE_03_TA_RECORD, Memory.TIME_ATTACK_TIMER_ON_END_SCREEN_STAGE_03)
+    TA_STAGE_04 = TAStage(0x17, Memory.STAGE_04_TA_RECORD, Memory.TIME_ATTACK_TIMER_ON_END_SCREEN_STAGE_04)
+    TA_STAGE_05 = TAStage(0x18, Memory.STAGE_05_TA_RECORD, Memory.TIME_ATTACK_TIMER_ON_END_SCREEN_STAGE_05)
+    CA_STAGE_01 = CAStage(0x19, Memory.STAGE_01_TA_RECORD, Memory.COMBO_ATTACK_COMBO_ON_END_SCREEN_STAGE_01)
+    CA_STAGE_02 = CAStage(0x1a, Memory.STAGE_02_TA_RECORD, Memory.COMBO_ATTACK_COMBO_ON_END_SCREEN_STAGE_02)
+    CA_STAGE_03 = CAStage(0x1b, Memory.STAGE_03_TA_RECORD, Memory.COMBO_ATTACK_COMBO_ON_END_SCREEN_STAGE_03)
     
 
 def is_ingame():
@@ -161,28 +165,28 @@ def end_screen_trigger():
         trigger(Memory.MENU_STATE == 0x002fe350)
     )
 
-def ta_end_screen():
+def ta_end_screen(stage: TAStage):
     return group(
         reset_next_if(Memory.MENU_FLOW_CONTROLLER == 0x06),
         and_next(delta(Memory.MENU_FLOW_CONTROLLER) == 0x0b),
         (Memory.MENU_FLOW_CONTROLLER == 0x0c).with_hits(1),
-        delta(Memory.TIME_ATTACK_TIMER_ON_END_SCREEN) != Memory.TIME_ATTACK_TIMER_ON_END_SCREEN
+        delta(stage.END_SCREEN) != stage.END_SCREEN
     )
 
-def ta_end_screen_trigger():
+def ta_end_screen_trigger(stage):
     return group(
         reset_next_if(Memory.MENU_FLOW_CONTROLLER == 0x06),
         and_next(delta(Memory.MENU_FLOW_CONTROLLER) == 0x0b),
         (Memory.MENU_FLOW_CONTROLLER == 0x0c).with_hits(1),
-        trigger(delta(Memory.TIME_ATTACK_TIMER_ON_END_SCREEN) != Memory.TIME_ATTACK_TIMER_ON_END_SCREEN)
+        trigger(delta(stage.END_SCREEN) != stage.END_SCREEN)
     )
 
-def ca_end_screen():
+def ca_end_screen(castage: CAStage):
     return group(
         reset_next_if(Memory.MENU_FLOW_CONTROLLER == 0x06),
         and_next(delta(Memory.MENU_FLOW_CONTROLLER) == 0x0b),
         (Memory.MENU_FLOW_CONTROLLER == 0x0c).with_hits(1),
-        delta(Memory.COMBO_ATTACK_COMBO_ON_END_SCREEN) != Memory.COMBO_ATTACK_COMBO_ON_END_SCREEN
+        delta(castage.END_SCREEN) != castage.END_SCREEN
     )
 
 def unlock_ca():

@@ -187,7 +187,7 @@ class ChainDiveSet(AchievementSet):
     
     @achievement(660323)
     def stage_02_ca(self, ach: Achievement):
-        ach.add_core(Stages.CA_STAGE_02.cleared(40))
+        ach.add_core(Stages.CA_STAGE_02.cleared(25))
     
     @achievement(660324)
     def stage_03_ca(self, ach: Achievement):
