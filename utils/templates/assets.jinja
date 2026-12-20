@@ -7,8 +7,8 @@ achievements = OrderedDict({
 {% for achievement in achievements %}
     {{ achievement.id }}: Achievement(
         id={{ achievement.id }},
-        title="""{{ achievement.title }}""",
-        description="""{{ achievement.desc }}""",
+        title="""{{ achievement.title | replace("\"", "\\\"") }}""",
+        description="""{{ achievement.desc | replace("\"", "\\\"") }}""",
         points={{ achievement.points }},
     {% if achievement.badge %}
         badge="{{ achievement.badge }}",

@@ -1,109 +1,109 @@
 1.0
 ChainDive
-660231:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=0":"Turba Attacks":"Clear Turba Occupied Zone":::progression:blobdash:5:::::753741
-660232:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=1":"stage_02_clear":"Clear Nayarseri City":::progression:blobdash:3:::::753742
-660233:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=2":"stage_03_clear":"Clear Legacy of the Exceeders":::progression:blobdash:10:::::753743
-660234:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=3":"stage_04_clear":"Clear Giant Observatory":::progression:blobdash:3:::::753744
-660235:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=4":"stage_05_clear":"Clear Jedda's Laboratory":::progression:blobdash:2:::::753866
-660236:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=5":"stage_06_clear":"Clear Underground Science City":::progression:blobdash:5:::::753867
-660237:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=6":"stage_07_clear":"Clear Ragnarok Ruins":::progression:blobdash:10:::::753868
-660238:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=7":"stage_08_clear":"Clear Elm Air Transport Flight":::progression:blobdash:5:::::753869
-660239:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=8":"stage_09_clear":"Clear Ruins of Sur":::progression:blobdash:5:::::753980
-660240:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=9":"stage_10_clear":"Clear Collapsing Ruins of Sur":::progression:blobdash:5:::::753981
-660241:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=10":"stage_11_clear":"Clear Antimatter Storage":::progression:blobdash:10:::::753982
-660242:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=11":"stage_12_clear":"Clear Omega Base":::progression:blobdash:10:::::753983
-660243:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=12":"stage_13_clear":"Clear Snowbound Agora Valley":::progression:blobdash:5:::::753984
-660244:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=13":"stage_14_clear":"Clear Agora Valley Rift":::progression:blobdash:3:::::753985
-660245:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=14":"stage_15_clear":"Clear Mount Atna Comm Tower":::progression:blobdash:5:::::753986
-660246:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=15":"stage_16_clear":"Clear Skies over Atna City":::progression:blobdash:5:::::753987
-660247:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=16":"Fire Hazard":"Clear Erupting Elzrem":::progression:blobdash:5:::::753988
-660248:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=17":"stage_18_clear":"Clear Inside Elzrem":::progression:blobdash:10:::::753989
-660249:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=18":"Become as Gods":"Clear Egg of the Gods":::win_condition:blobdash:10:::::753990
+660231:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=0":"Turba Attacks":"Clear \"Turba Occupied Zone\"":::progression:blobdash:5:::::753741
+660232:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=1":"Sweeping City Streets":"Clear \"Nayarseri City\"":::progression:blobdash:3:::::753742
+660233:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=2":"Purging History":"Clear \"Legacy of the Exceeders\"":::progression:blobdash:10:::::753743
+660234:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=3":"Tricky Tower":"Clear \"Giant Observatory\"":::progression:blobdash:3:::::753744
+660235:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=4":"A Labyrinth of a Laboratory":"Clear \"Jedda's Laboratory\"":::progression:blobdash:2:::::753866
+660236:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=5":"Toxic Hazard":"Clear \"Underground Science City\"":::progression:blobdash:5:::::753867
+660237:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=6":"What Lies Below":"Clear \"Ragnarok Ruins\"":::progression:blobdash:10:::::753868
+660238:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=7":"Air Traffic Control":"Clear \"Elm Air Transport Flight\"":::progression:blobdash:5:::::753869
+660239:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=8":"A Serene Landscape":"Clear \"Ruins of Sur\"":::progression:blobdash:5:::::753980
+660240:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=9":"Cataclysm":"Clear \"Collapsing Ruins of Sur\"":::progression:blobdash:5:::::753981
+660241:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=10":"Seaside Showdown":"Clear \"Antimatter Storage\"":::progression:blobdash:10:::::753982
+660242:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=11":"The Alpha":"Clear \"Omega Base\"":::progression:blobdash:10:::::753983
+660243:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=12":"Mountain Climber":"Clear \"Snowbound Agora Valley\"":::progression:blobdash:5:::::753984
+660244:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=13":"Out Skiing":"Clear \"Agora Valley Rift\"":::progression:blobdash:3:::::753985
+660245:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=14":"Transmission Complete":"Clear \"Mount Atna Comm Tower\"":::progression:blobdash:5:::::753986
+660246:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=15":"Emergency Landing":"Clear \"Skies over Atna City\"":::progression:blobdash:5:::::753987
+660247:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=16":"Fire Hazard":"Clear \"Erupting Elzrem\"":::progression:blobdash:5:::::753988
+660248:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=17":"Molten Crater":"Clear \"Inside Elzrem\"":::progression:blobdash:10:::::753989
+660249:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=18":"Become as Gods":"Clear \"Egg of the Gods\"":::win_condition:blobdash:10:::::753990
 661206:"d0xX29a88c=0_0xX29a88c=1_d0xX29a890=1_0xX29a890=2_0xX39c118=0_0xX36d454=14":"Surely There's Another Ending":"Clear the game a second time and unlock Combo Attack Mode"::::blobdash:10:::::755011
-661207:"Z:0xX39c118=3138160_N:0xX36c614=0_N:0xX36c830=1_0xX36d454=12.1._T:d0xX39c118=0_T:0xX39c118=3138384_R:0xH36c6f5=1":"Who Needs Superpowers":"Clear Turba Occupied Zone without using the Time Freeze mechanic":::missable:blobdash:5:::::755012
-661214:"Z:0xX39c118=3138160_N:0xX36c614=1_N:0xX36c830=1_0xX36d454=12.1._T:d0xX39c118=0_T:0xX39c118=3138384_R:0xX36c830>6000":"Night Cruising":"Clear Nayarseri City in under 1 minute and 40 seconds":::missable:blobdash:5:::::755015
-661215:"Z:0xX39c118=3138160_N:0xX36c614=3_N:0xX36c830=1_0xX36d454=12.1._T:d0xX39c118=0_T:0xX39c118=3138384_R:0xX36c6b0>0":"Ascension":"Clear Giant Observatory without taking damage":::missable:blobdash:5:::::755017
-661216:"Z:0xX39c118=3138160_N:0xX36c614=5_N:0xX36c830=1_0xX36d454=12.1._T:d0xX39c118=0_T:0xX39c118=3138384_0xX2a6330=700_0xX2a6334=700_0xX2a6338=700_0xX2a633c=700":"Not a Scratch":"Clear Underground Science City without letting any of the helicopters take damage":::missable:blobdash:25:::::755018
-661217:"0xX36c614=6_0xX36c830>0_0xX36d454=12_d0xX36c3c8=49_0xX36c3c8=50":"Cave Cleaning":"In Ragnarok Ruins, achieve a combo of 50 or more":::missable:blobdash:10:::::755023
-661218:"Z:0xX39c118=3138160_N:0xX36c614=8_N:0xX36c830=1_0xX36d454=12.1._T:d0xX39c118=0_T:0xX39c118=3138384_R:0xX36c830>7200":"Fast Tour":"Clear Ruins of Sur in under 2 minutes":::missable:blobdash:5:::::755016
-661219:"Z:0xX39c118=3138160_N:0xX36c614=9_N:0xX36c830=1_0xX36d454=12.1._T:d0xX39c118=0_T:0xX39c118=3138384_R:0xH36c7b0!=2":"I've Got You":"Clear Collapsing Ruins of Sur without dropping Teal":::missable:blobdash:5:::::755024
-661220:"Z:0xX39c118=3138160_N:0xX36c614=10_N:0xX36c830=1_0xX36d454=12.1._T:d0xX39c118=0_T:0xX39c118=3138384_N:d0xX36c6cc=1_R:0xX36c6cc=0.2.":"Outrunning with Style":"Clear Antimatter Storage without jumping more than once":::missable:blobdash:10:::::755025
-661221:"Z:0xX39c118=3138160_N:0xX36c614=11_N:0xX36c830=1_0xX36d454=12.1._T:d0xX39c118=0_T:0xX39c118=3138384_R:0xX36c6b0>20":"Worm in the Storm":"Clear Omega Base with Damage Rank S":::missable:blobdash:25:::::755022
-661222:"Z:0xX39c118=3138160_N:0xX36c614=12_N:0xX36c830=1_0xX36d454=12.1._T:d0xX39c118=0_T:0xX39c118=3138384_0xX29b640=100":"Blinded by the Snow":"Clear Snowbound Agora Valley without Princess Aphrodia taking damage":::missable:blobdash:5:::::755019
-661253:"Z:0xX39c118=3138160_N:0xX36c614=14_N:0xX36c830=1_0xX36d454=12.1._T:d0xX39c118=0_T:0xX39c118=3138384_0xX29b640=100_0xX29b644=100":"Crystal Clear":"Clear Mount Atna Comm Tower without Arakina and Iora taking damage":::missable:blobdash:10:::::755020
-661208:"Z:0xX39c118=3138160_N:0xX36c614=15_N:0xX36c830=1_0xX36d454=12.1._T:d0xX39c118=0_T:0xX39c118=3138384_R:0xH36c6f5=1":"Difficult Manoeuvering":"Clear Skies over Atna City without using the Time Freeze mechanic":::missable:blobdash:10:::::755014
-661223:"Z:0xX39c118=3138160_N:0xX36c614=16_N:0xX36c830=1_0xX36d454=12.1._T:d0xX39c118=0_T:0xX39c118=3138384_R:0xX36c6b0>10":"Trial of Fire":"Clear Erupting Elzrem with Damage Rank S":::missable:blobdash:10:::::755021
-661209:"Z:0xX39c118=3138160_N:0xX36c614=17_N:0xX36c830=1_0xX36d454=12.1._T:d0xX39c118=0_T:0xX39c118=3138384_R:0xH36c6f5=1":"Fistfight in a Volcano":"Clear Inside Elzrem without using the Time Freeze mechanic":::missable:blobdash:25:::::755013
-660309:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._T:d0xX2fe110!=0xX2fe110_0xX36c614=20_0xX36c830<=2400":"stage_01_ta":"Clear Turba Occupied Zone in Time Attack mode in under 40 seconds"::::blobdash:5:::::755041
-660310:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._T:d0xX2fe120!=0xX2fe120_0xX36c614=21_0xX36c830<=5400":"stage_02_ta":"Clear Ruins of Sur in Time Attack Mode in under 1 minute and 30 seconds"::::blobdash:10:::::755040
-660311:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._T:d0xX2fe130!=0xX2fe130_0xX36c614=22_0xX36c830<=1800":"stage_03_ta":"Clear Collapsing Ruins of Sur in Time Attack Mode in under 30 seconds"::::blobdash:10:::::755039
-660312:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._T:d0xX2fe140!=0xX2fe140_0xX36c614=23_0xX36c830<=9600":"stage_04_ta":"Clear Antimatter Storage in Time Attack Mode in under 2 minute and 40 seconds"::::blobdash:25:::::755038
-660313:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._T:d0xX2fe150!=0xX2fe150_0xX36c614=24_0xX36c830<=4500":"stage_05_ta":"Clear Erupting Elzrem in Time Attack Mode in under 1 minute and 15 seconds"::::blobdash:10:::::755037
-660322:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._d0xX2fe160!=0xX2fe160_0xX36c614=25_0xX2fe160>=50":"stage_01_ca":"Achieve a combo of 50 in Turba Occupied Zone in Combo Attack Mode"::::blobdash:10:::::755031
-660323:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._d0xX2fe170!=0xX2fe170_0xX36c614=26_0xX2fe170>=25":"stage_02_ca":"Achieve a combo of 25 in Mount Atna Comm Tower in Combo Attack Mode"::::blobdash:10:::::755030
-660324:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._d0xX2fe180!=0xX2fe180_0xX36c614=27_0xX2fe180>=50":"stage_03_ca":"Achieve a combo of 50 in Egg of the Gods in Combo Attack Mode"::::blobdash:10:::::755029
-660250:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=0_d0xH39b520=3_0xH39b520<=1_0xH2fe807<=1":"Turba Destruction":"Clear Turba Occupied Zone with a Total Rank of A or better":::missable:blobdash:3:::::753745
-660251:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=1_d0xH39b521=3_0xH39b521<=1_0xH2fe807<=1":"stage_02_A":"Clear Nayarseri City with a Total Rank of A or better":::missable:blobdash:5:::::753746
-660252:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=2_d0xH39b522=3_0xH39b522<=1_0xH2fe807<=1":"stage_03_A":"Clear Legacy of the Exceeders with a Total Rank of A or better":::missable:blobdash:10:::::753747
-660253:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=3_d0xH39b523=3_0xH39b523<=1_0xH2fe807<=1":"stage_04_A":"Clear Giant Observatory with a Total Rank of A or better":::missable:blobdash:5:::::753748
-660254:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=4_d0xH39b524=3_0xH39b524<=1_0xH2fe807<=1":"stage_05_A":"Clear Jedda's Laboratory with a Total Rank of A or better":::missable:blobdash:2:::::753870
-660255:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=5_d0xH39b525=3_0xH39b525<=1_0xH2fe807<=1":"stage_06_A":"Clear Underground Science City with a Total Rank of A or better or better":::missable:blobdash:10:::::753871
-660256:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=6_d0xH39b526=3_0xH39b526<=1_0xH2fe807<=1":"stage_07_A":"Clear Ragnarok Ruins with a Total Rank of A or better":::missable:blobdash:5:::::753872
-660257:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=7_d0xH39b527=3_0xH39b527<=1_0xH2fe807<=1":"stage_08_A":"Clear Elm Air Transport Flight with a Total Rank of A or better":::missable:blobdash:5:::::753873
-660258:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=8_d0xH39b528=3_0xH39b528<=1_0xH2fe807<=1":"stage_09_A":"Clear Ruins of Sur with a Total Rank of A or better":::missable:blobdash:5:::::753991
-660259:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=9_d0xH39b529=3_0xH39b529<=1_0xH2fe807<=1":"stage_10_A":"Clear Collapsing Ruins of Sur with a Total Rank of A or better":::missable:blobdash:3:::::753992
-660260:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=10_d0xH39b52a=3_0xH39b52a<=1_0xH2fe807<=1":"stage_11_A":"Clear Antimatter Storage with a Total Rank of A or better":::missable:blobdash:5:::::753993
-660261:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=11_d0xH39b52b=3_0xH39b52b<=1_0xH2fe807<=1":"stage_12_A":"Clear Omega Base with a Total Rank of A or better":::missable:blobdash:5:::::753994
-660262:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=12_d0xH39b52c=3_0xH39b52c<=1_0xH2fe807<=1":"stage_13_A":"Clear Snowbound Agora Valley with a Total Rank of A or better":::missable:blobdash:5:::::753995
-660263:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=13_d0xH39b52d=3_0xH39b52d<=1_0xH2fe807<=1":"stage_14_A":"Clear Agora Valley Rift with a Total Rank of A or better":::missable:blobdash:3:::::753996
-660264:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=14_d0xH39b52e=3_0xH39b52e<=1_0xH2fe807<=1":"stage_15_A":"Clear Mount Atna Comm Tower with a Total Rank of A or better":::missable:blobdash:5:::::753997
-660265:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=15_d0xH39b52f=3_0xH39b52f<=1_0xH2fe807<=1":"stage_16_A":"Clear Skies over Atna City with a Total Rank of A or better":::missable:blobdash:5:::::753998
-660266:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=16_d0xH39b530=3_0xH39b530<=1_0xH2fe807<=1":"stage_17_A":"Clear Erupting Elzrem with a Total Rank of A or better":::missable:blobdash:5:::::753999
-660267:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=17_d0xH39b531=3_0xH39b531<=1_0xH2fe807<=1":"stage_18_A":"Clear Inside Elzrem with a Total Rank of A or better":::missable:blobdash:10:::::754000
-660268:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=18_d0xH39b532=3_0xH39b532<=1_0xH2fe807<=1":"stage_19_A":"Clear Egg of the Gods with a Total Rank of A or better":::missable:blobdash:3:::::754001
-L181127:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=0":"0=1":"1=1":"M:0xX36c830":FRAMES:"Turba Occupied Zone - Story Time Trial":Clear Turba Occupied Zone as fast as possible:1
-L181128:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=1":"0=1":"1=1":"M:0xX36c830":FRAMES:"Nayarseri City - Story Time Trial":Clear Nayarseri City as fast as possible:1
-L181129:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=2":"0=1":"1=1":"M:0xX36c830":FRAMES:"Legacy of the Exceeders - Story Time Trial":Clear Legacy of the Exceeders as fast as possible:1
-L181130:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=3":"0=1":"1=1":"M:0xX36c830":FRAMES:"Giant Observatory - Story Time Trial":Clear Giant Observatory as fast as possible:1
-L181131:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=4":"0=1":"1=1":"M:0xX36c830":FRAMES:"Jedda's Laboratory - Story Time Trial":Clear Jedda's Laboratory as fast as possible:1
-L181132:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=5":"0=1":"1=1":"M:0xX36c830":FRAMES:"Underground Science City - Story Time Trial":Clear Underground Science City as fast as possible:1
-L181133:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=6":"0=1":"1=1":"M:0xX36c830":FRAMES:"Ragnarok Ruins - Story Time Trial":Clear Ragnarok Ruins as fast as possible:1
-L181134:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=7":"0=1":"1=1":"M:0xX36c830":FRAMES:"Elm Air Transport Flight - Story Time Trial":Clear Elm Air Transport Flight as fast as possible:1
-L181135:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=8":"0=1":"1=1":"M:0xX36c830":FRAMES:"Ruins of Sur - Story Time Trial":Clear Ruins of Sur as fast as possible:1
-L181136:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=9":"0=1":"1=1":"M:0xX36c830":FRAMES:"Collapsing Ruins of Sur - Story Time Trial":Clear Collapsing Ruins of Sur as fast as possible:1
-L181137:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=10":"0=1":"1=1":"M:0xX36c830":FRAMES:"Antimatter Storage - Story Time Trial":Clear Antimatter Storage as fast as possible:1
-L181138:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=11":"0=1":"1=1":"M:0xX36c830":FRAMES:"Omega Base - Story Time Trial":Clear Omega Base as fast as possible:1
-L181139:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=12":"0=1":"1=1":"M:0xX36c830":FRAMES:"Snowbound Agora Valley - Story Time Trial":Clear Snowbound Agora Valley as fast as possible:1
-L181140:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=13":"0=1":"1=1":"M:0xX36c830":FRAMES:"Agora Valley Rift - Story Time Trial":Clear Agora Valley Rift as fast as possible:1
-L181141:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=14":"0=1":"1=1":"M:0xX36c830":FRAMES:"Mount Atna Comm Tower - Story Time Trial":Clear Mount Atna Comm Tower as fast as possible:1
-L181142:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=15":"0=1":"1=1":"M:0xX36c830":FRAMES:"Skies over Atna City - Story Time Trial":Clear Skies over Atna City as fast as possible:1
-L181143:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=16":"0=1":"1=1":"M:0xX36c830":FRAMES:"Erupting Elzrem - Story Time Trial":Clear Erupting Elzrem as fast as possible:1
-L181144:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=17":"0=1":"1=1":"M:0xX36c830":FRAMES:"Inside Elzrem - Story Time Trial":Clear Inside Elzrem as fast as possible:1
-L181145:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=18":"0=1":"1=1":"M:0xX36c830":FRAMES:"Egg of the Gods - Story Time Trial":Clear Egg of the Gods as fast as possible:1
-L181146:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._d0xX2fe110!=0xX2fe110_0xX36c614=20":"0=1":"1=1":"M:0xX36c830":FRAMES:"Turba Occupied Zone - Time Attack Mode":Clear Turba Occupied Zone in Time Attack mode as fast as possible:1
-L181147:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._d0xX2fe120!=0xX2fe120_0xX36c614=21":"0=1":"1=1":"M:0xX36c830":FRAMES:"Ruins of Sur - Time Attack Mode":Clear Ruins of Sur in Time Attack Mode as fast as possible:1
-L181148:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._d0xX2fe130!=0xX2fe130_0xX36c614=22":"0=1":"1=1":"M:0xX36c830":FRAMES:"Collapsing Ruins of Sur - Time Attack Mode":Clear Collapsing Ruins of Sur in Time Attack Mode as fast as possible:1
-L181149:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._d0xX2fe140!=0xX2fe140_0xX36c614=23":"0=1":"1=1":"M:0xX36c830":FRAMES:"Antimatter Storage - Time Attack Mode":Clear Antimatter Storage in Time Attack Mode as fast as possible:1
-L181150:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._d0xX2fe150!=0xX2fe150_0xX36c614=24":"0=1":"1=1":"M:0xX36c830":FRAMES:"Erupting Elzrem - Time Attack Mode":Clear Erupting Elzrem in Time Attack Mode as fast as possible:1
-L181151:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._d0xX2fe160!=0xX2fe160_0xX36c614=25":"0=1":"1=1":"M:0xX2fe160":VALUE:"Turba Occupied Zone - Combo Attack Mode":Achieve the biggest combo in Turba Occupied Zone in Combo Attack Mode:0
-L181152:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._d0xX2fe170!=0xX2fe170_0xX36c614=26":"0=1":"1=1":"M:0xX2fe170":VALUE:"Mount Atna Comm Tower - Combo Attack Mode":Achieve the biggest combo in Mount Atna Comm Tower in Combo Attack Mode:0
-L181153:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._d0xX2fe180!=0xX2fe180_0xX36c614=27":"0=1":"1=1":"M:0xX2fe180":VALUE:"Egg of the Gods - Combo Attack Mode":Achieve the biggest combo in Egg of the Gods in Combo Attack Mode:0
-659818|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=0_d0xH39b520=3_0xH39b520=0_0xH2fe807=0":"Movin' On":"Clear Turba Occupied Zone with a Total Rank of S":::missable:blobdash:25:::::754791
-659819|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=1_d0xH39b521=3_0xH39b521=0_0xH2fe807=0":"Decline of the City":"Clear Nayarseri City with a Total Rank of S":::missable:blobdash:10:::::754792
-659820|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=2_d0xH39b522=3_0xH39b522=0_0xH2fe807=0":"Approaching Shadows":"Clear Legacy of the Exceeders with a Total Rank of S":::missable:blobdash:25:::::754793
-659821|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=3_d0xH39b523=3_0xH39b523=0_0xH2fe807=0":"Never Look Back":"Clear Giant Observatory with a Total Rank of S":::missable:blobdash:10:::::754794
-659822|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=4_d0xH39b524=3_0xH39b524=0_0xH2fe807=0":"Hunter":"Clear Jedda's Laboratory with a Total Rank of S":::missable:blobdash:5:::::754795
-659823|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=5_d0xH39b525=3_0xH39b525=0_0xH2fe807=0":"Toxic Factory":"Clear Underground Science City with a Total Rank of S":::missable:blobdash:50:::::754796
-659824|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=6_d0xH39b526=3_0xH39b526=0_0xH2fe807=0":"Hidden Ruins":"Clear Ragnarok Ruins with a Total Rank of S":::missable:blobdash:25:::::754797
-659825|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=7_d0xH39b527=3_0xH39b527=0_0xH2fe807=0":"Distance":"Clear Elm Air Transport Flight with a Total Rank of S":::missable:blobdash:25:::::754798
-659826|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=8_d0xH39b528=3_0xH39b528=0_0xH2fe807=0":"Ruins of Tranquility":"Clear Ruins of Sur with a Total Rank of S":::missable:blobdash:25:::::754799
-659827|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=9_d0xH39b529=3_0xH39b529=0_0xH2fe807=0":"Sky Painter":"Clear Collapsing Ruins of Sur with a Total Rank of S":::missable:blobdash:25:::::754800
-659828|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=10_d0xH39b52a=3_0xH39b52a=0_0xH2fe807=0":"Eternal Darkness":"Clear Antimatter Storage with a Total Rank of S":::missable:blobdash:50:::::754801
-659829|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=11_d0xH39b52b=3_0xH39b52b=0_0xH2fe807=0":"Overwhelming Power":"Clear Omega Base with a Total Rank of S":::missable:blobdash:25:::::754802
-659830|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=12_d0xH39b52c=3_0xH39b52c=0_0xH2fe807=0":"Sorcery":"Clear Snowbound Agora Valley with a Total Rank of S":::missable:blobdash:25:::::754803
-659831|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=13_d0xH39b52d=3_0xH39b52d=0_0xH2fe807=0":"Escape from the Planet":"Clear Agora Valley Rift with a Total Rank of S":::missable:blobdash:10:::::754804
-659832|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=14_d0xH39b52e=3_0xH39b52e=0_0xH2fe807=0":"Exceed":"Clear Mount Atna Comm Tower with a Total Rank of S":::missable:blobdash:25:::::754805
-659833|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=15_d0xH39b52f=3_0xH39b52f=0_0xH2fe807=0":"Into the Air":"Clear Skies over Atna City with a Total Rank of S":::missable:blobdash:25:::::754806
-659834|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=16_d0xH39b530=3_0xH39b530=0_0xH2fe807=0":"Radiance":"Clear Erupting Elzrem with a Total Rank of S":::missable:blobdash:25:::::754807
-659835|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=17_d0xH39b531=3_0xH39b531=0_0xH2fe807=0":"Lava Blood":"Clear Inside Elzrem with a Total Rank of S":::missable:blobdash:25:::::754808
-659836|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=18_d0xH39b532=3_0xH39b532=0_0xH2fe807=0":"Against God":"Clear Egg of the Gods with a Total Rank of S":::missable:blobdash:10:::::754809
+661207:"Z:0xX39c118=3138160_N:0xX36c614=0_N:0xX36c830=1_0xX36d454=12.1._T:d0xX39c118=0_T:0xX39c118=3138384_R:0xH36c6f5=1":"Who Needs Superpowers":"Clear \"Turba Occupied Zone\" without using the Time Freeze mechanic":::missable:blobdash:5:::::755012
+661214:"Z:0xX39c118=3138160_N:0xX36c614=1_N:0xX36c830=1_0xX36d454=12.1._T:d0xX39c118=0_T:0xX39c118=3138384_R:0xX36c830>6000":"Night Cruising":"Clear \"Nayarseri City\" in under 1 minute and 40 seconds":::missable:blobdash:5:::::755015
+661215:"Z:0xX39c118=3138160_N:0xX36c614=3_N:0xX36c830=1_0xX36d454=12.1._T:d0xX39c118=0_T:0xX39c118=3138384_R:0xX36c6b0>0":"Ascension":"Clear \"Giant Observatory\" without taking damage":::missable:blobdash:5:::::755017
+661216:"Z:0xX39c118=3138160_N:0xX36c614=5_N:0xX36c830=1_0xX36d454=12.1._T:d0xX39c118=0_T:0xX39c118=3138384_0xX2a6330=700_0xX2a6334=700_0xX2a6338=700_0xX2a633c=700":"Not a Scratch":"Clear \"Underground Science City\" without letting any of the helicopters take damage":::missable:blobdash:25:::::755018
+661217:"0xX36c614=6_0xX36c830>0_0xX36d454=12_d0xX36c3c8=49_0xX36c3c8=50":"Cave Cleaning":"In \"Ragnarok Ruins\", achieve a combo of 50 or more":::missable:blobdash:10:::::755023
+661218:"Z:0xX39c118=3138160_N:0xX36c614=8_N:0xX36c830=1_0xX36d454=12.1._T:d0xX39c118=0_T:0xX39c118=3138384_R:0xX36c830>7200":"Fast Tour":"Clear \"Ruins of Sur\" in under 2 minutes":::missable:blobdash:5:::::755016
+661219:"Z:0xX39c118=3138160_N:0xX36c614=9_N:0xX36c830=1_0xX36d454=12.1._T:d0xX39c118=0_T:0xX39c118=3138384_R:0xH36c7b0!=2":"I've Got You":"Clear \"Collapsing Ruins of Sur\" without dropping Teal":::missable:blobdash:5:::::755024
+661220:"Z:0xX39c118=3138160_N:0xX36c614=10_N:0xX36c830=1_0xX36d454=12.1._T:d0xX39c118=0_T:0xX39c118=3138384_N:d0xX36c6cc=1_R:0xX36c6cc=0.2.":"Outrunning with Style":"Clear \"Antimatter Storage\" without jumping more than once":::missable:blobdash:10:::::755025
+661221:"Z:0xX39c118=3138160_N:0xX36c614=11_N:0xX36c830=1_0xX36d454=12.1._T:d0xX39c118=0_T:0xX39c118=3138384_R:0xX36c6b0>20":"Worm in the Storm":"Clear \"Omega Base\" with Damage Rank S":::missable:blobdash:25:::::755022
+661222:"Z:0xX39c118=3138160_N:0xX36c614=12_N:0xX36c830=1_0xX36d454=12.1._T:d0xX39c118=0_T:0xX39c118=3138384_0xX29b640=100":"Blinded by the Snow":"Clear \"Snowbound Agora Valley\" without Princess Aphrodia taking damage":::missable:blobdash:5:::::755019
+661253:"Z:0xX39c118=3138160_N:0xX36c614=14_N:0xX36c830=1_0xX36d454=12.1._T:d0xX39c118=0_T:0xX39c118=3138384_0xX29b640=100_0xX29b644=100":"Crystal Clear":"Clear \"Mount Atna Comm Tower\" without Arakina and Iora taking damage":::missable:blobdash:10:::::755020
+661208:"Z:0xX39c118=3138160_N:0xX36c614=15_N:0xX36c830=1_0xX36d454=12.1._T:d0xX39c118=0_T:0xX39c118=3138384_R:0xH36c6f5=1":"Difficult Manoeuvering":"Clear \"Skies over Atna City\" without using the Time Freeze mechanic":::missable:blobdash:10:::::755014
+661223:"Z:0xX39c118=3138160_N:0xX36c614=16_N:0xX36c830=1_0xX36d454=12.1._T:d0xX39c118=0_T:0xX39c118=3138384_R:0xX36c6b0>10":"Trial of Fire":"Clear \"Erupting Elzrem\" with Damage Rank S":::missable:blobdash:10:::::755021
+661209:"Z:0xX39c118=3138160_N:0xX36c614=17_N:0xX36c830=1_0xX36d454=12.1._T:d0xX39c118=0_T:0xX39c118=3138384_R:0xH36c6f5=1":"Fistfight in a Volcano":"Clear \"Inside Elzrem\" without using the Time Freeze mechanic":::missable:blobdash:25:::::755013
+660309:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._T:d0xX2fe110!=0xX2fe110_0xX36c614=20_0xX36c830<=2400":"Wasteland Flyover":"Clear \"Turba Occupied Zone\" in Time Attack mode in under 40 seconds"::::blobdash:5:::::755041
+660310:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._T:d0xX2fe120!=0xX2fe120_0xX36c614=21_0xX36c830<=5400":"Leaping Through the Ruins":"Clear \"Ruins of Sur\" in Time Attack Mode in under 1 minute and 30 seconds"::::blobdash:10:::::755040
+660311:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._T:d0xX2fe130!=0xX2fe130_0xX36c614=22_0xX36c830<=1800":"Rubble Rumble":"Clear \"Collapsing Ruins of Sur\" in Time Attack Mode in under 30 seconds"::::blobdash:10:::::755039
+660312:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._T:d0xX2fe140!=0xX2fe140_0xX36c614=23_0xX36c830<=9600":"Race to the Shore":"Clear \"Antimatter Storage\" in Time Attack Mode in under 2 minute and 40 seconds"::::blobdash:25:::::755038
+660313:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._T:d0xX2fe150!=0xX2fe150_0xX36c614=24_0xX36c830<=4500":"Inferno Sprint":"Clear \"Erupting Elzrem\" in Time Attack Mode in under 1 minute and 15 seconds"::::blobdash:10:::::755037
+660322:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._d0xX2fe160!=0xX2fe160_0xX36c614=25_0xX2fe160>=50":"Wasteland Combo Master":"Achieve a combo of 50 in \"Turba Occupied Zone\" in Combo Attack Mode"::::blobdash:10:::::755031
+660323:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._d0xX2fe170!=0xX2fe170_0xX36c614=26_0xX2fe170>=25":"Mountain Combo Master":"Achieve a combo of 25 in \"Mount Atna Comm Tower\" in Combo Attack Mode"::::blobdash:10:::::755030
+660324:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._d0xX2fe180!=0xX2fe180_0xX36c614=27_0xX2fe180>=50":"Combo God":"Achieve a combo of 50 in \"Egg of the Gods\" in Combo Attack Mode"::::blobdash:10:::::755029
+660250:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=0_d0xH39b520=3_0xH39b520<=1_0xH2fe807<=1":"Turba Destruction":"Clear \"Turba Occupied Zone\" with a Total Rank of A or better":::missable:blobdash:3:::::753745
+660251:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=1_d0xH39b521=3_0xH39b521<=1_0xH2fe807<=1":"Fly High":"Clear \"Nayarseri City\" with a Total Rank of A or better":::missable:blobdash:5:::::753746
+660252:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=2_d0xH39b522=3_0xH39b522<=1_0xH2fe807<=1":"Rolling Menace":"Clear \"Legacy of the Exceeders\" with a Total Rank of A or better":::missable:blobdash:10:::::753747
+660253:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=3_d0xH39b523=3_0xH39b523<=1_0xH2fe807<=1":"Beyond the Heavens":"Clear \"Giant Observatory\" with a Total Rank of A or better":::missable:blobdash:5:::::753748
+660254:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=4_d0xH39b524=3_0xH39b524<=1_0xH2fe807<=1":"Maze Conquered":"Clear \"Jedda's Laboratory\" with a Total Rank of A or better":::missable:blobdash:2:::::753870
+660255:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=5_d0xH39b525=3_0xH39b525<=1_0xH2fe807<=1":"Flosser Savior":"Clear \"Underground Science City\" with a Total Rank of A or better or better":::missable:blobdash:10:::::753871
+660256:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=6_d0xH39b526=3_0xH39b526<=1_0xH2fe807<=1":"Dust to Dust":"Clear \"Ragnarok Ruins\" with a Total Rank of A or better":::missable:blobdash:5:::::753872
+660257:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=7_d0xH39b527=3_0xH39b527<=1_0xH2fe807<=1":"EAP270 Safe Again":"Clear \"Elm Air Transport Flight\" with a Total Rank of A or better":::missable:blobdash:5:::::753873
+660258:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=8_d0xH39b528=3_0xH39b528<=1_0xH2fe807<=1":"Legacy of the Fallen":"Clear \"Ruins of Sur\" with a Total Rank of A or better":::missable:blobdash:5:::::753991
+660259:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=9_d0xH39b529=3_0xH39b529<=1_0xH2fe807<=1":"Efficient Princess Saver":"Clear \"Collapsing Ruins of Sur\" with a Total Rank of A or better":::missable:blobdash:3:::::753992
+660260:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=10_d0xH39b52a=3_0xH39b52a<=1_0xH2fe807<=1":"At the Speed of Light":"Clear \"Antimatter Storage\" with a Total Rank of A or better":::missable:blobdash:5:::::753993
+660261:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=11_d0xH39b52b=3_0xH39b52b<=1_0xH2fe807<=1":"Barrier Surge":"Clear \"Omega Base\" with a Total Rank of A or better":::missable:blobdash:5:::::753994
+660262:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=12_d0xH39b52c=3_0xH39b52c<=1_0xH2fe807<=1":"Snow Storm":"Clear \"Snowbound Agora Valley\" with a Total Rank of A or better":::missable:blobdash:5:::::753995
+660263:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=13_d0xH39b52d=3_0xH39b52d<=1_0xH2fe807<=1":"Sick Moves":"Clear \"Agora Valley Rift\" with a Total Rank of A or better":::missable:blobdash:3:::::753996
+660264:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=14_d0xH39b52e=3_0xH39b52e<=1_0xH2fe807<=1":"No Signal Loss":"Clear \"Mount Atna Comm Tower\" with a Total Rank of A or better":::missable:blobdash:5:::::753997
+660265:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=15_d0xH39b52f=3_0xH39b52f<=1_0xH2fe807<=1":"Master of the Sky":"Clear \"Skies over Atna City\" with a Total Rank of A or better":::missable:blobdash:5:::::753998
+660266:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=16_d0xH39b530=3_0xH39b530<=1_0xH2fe807<=1":"Blazing Hot":"Clear \"Erupting Elzrem\" with a Total Rank of A or better":::missable:blobdash:5:::::753999
+660267:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=17_d0xH39b531=3_0xH39b531<=1_0xH2fe807<=1":"Heart of the Volcano":"Clear \"Inside Elzrem\" with a Total Rank of A or better":::missable:blobdash:10:::::754000
+660268:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=18_d0xH39b532=3_0xH39b532<=1_0xH2fe807<=1":"Final Showdown":"Clear \"Egg of the Gods\" with a Total Rank of A or better":::missable:blobdash:3:::::754001
+L181127:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=0":"0=1":"1=1":"M:0xX36c830":FRAMES:"Turba Occupied Zone - Story Time Trial":Clear "Turba Occupied Zone" as fast as possible:1
+L181128:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=1":"0=1":"1=1":"M:0xX36c830":FRAMES:"Nayarseri City - Story Time Trial":Clear "Nayarseri City" as fast as possible:1
+L181129:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=2":"0=1":"1=1":"M:0xX36c830":FRAMES:"Legacy of the Exceeders - Story Time Trial":Clear "Legacy of the Exceeders" as fast as possible:1
+L181130:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=3":"0=1":"1=1":"M:0xX36c830":FRAMES:"Giant Observatory - Story Time Trial":Clear "Giant Observatory" as fast as possible:1
+L181131:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=4":"0=1":"1=1":"M:0xX36c830":FRAMES:"Jedda's Laboratory - Story Time Trial":Clear "Jedda's Laboratory" as fast as possible:1
+L181132:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=5":"0=1":"1=1":"M:0xX36c830":FRAMES:"Underground Science City - Story Time Trial":Clear "Underground Science City" as fast as possible:1
+L181133:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=6":"0=1":"1=1":"M:0xX36c830":FRAMES:"Ragnarok Ruins - Story Time Trial":Clear "Ragnarok Ruins" as fast as possible:1
+L181134:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=7":"0=1":"1=1":"M:0xX36c830":FRAMES:"Elm Air Transport Flight - Story Time Trial":Clear "Elm Air Transport Flight" as fast as possible:1
+L181135:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=8":"0=1":"1=1":"M:0xX36c830":FRAMES:"Ruins of Sur - Story Time Trial":Clear "Ruins of Sur" as fast as possible:1
+L181136:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=9":"0=1":"1=1":"M:0xX36c830":FRAMES:"Collapsing Ruins of Sur - Story Time Trial":Clear "Collapsing Ruins of Sur" as fast as possible:1
+L181137:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=10":"0=1":"1=1":"M:0xX36c830":FRAMES:"Antimatter Storage - Story Time Trial":Clear "Antimatter Storage" as fast as possible:1
+L181138:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=11":"0=1":"1=1":"M:0xX36c830":FRAMES:"Omega Base - Story Time Trial":Clear "Omega Base" as fast as possible:1
+L181139:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=12":"0=1":"1=1":"M:0xX36c830":FRAMES:"Snowbound Agora Valley - Story Time Trial":Clear "Snowbound Agora Valley" as fast as possible:1
+L181140:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=13":"0=1":"1=1":"M:0xX36c830":FRAMES:"Agora Valley Rift - Story Time Trial":Clear "Agora Valley Rift" as fast as possible:1
+L181141:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=14":"0=1":"1=1":"M:0xX36c830":FRAMES:"Mount Atna Comm Tower - Story Time Trial":Clear "Mount Atna Comm Tower" as fast as possible:1
+L181142:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=15":"0=1":"1=1":"M:0xX36c830":FRAMES:"Skies over Atna City - Story Time Trial":Clear "Skies over Atna City" as fast as possible:1
+L181143:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=16":"0=1":"1=1":"M:0xX36c830":FRAMES:"Erupting Elzrem - Story Time Trial":Clear "Erupting Elzrem" as fast as possible:1
+L181144:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=17":"0=1":"1=1":"M:0xX36c830":FRAMES:"Inside Elzrem - Story Time Trial":Clear "Inside Elzrem" as fast as possible:1
+L181145:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=18":"0=1":"1=1":"M:0xX36c830":FRAMES:"Egg of the Gods - Story Time Trial":Clear "Egg of the Gods" as fast as possible:1
+L181146:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._d0xX2fe110!=0xX2fe110_0xX36c614=20":"0=1":"1=1":"M:0xX36c830":FRAMES:"Turba Occupied Zone - Time Attack Mode":Clear "Turba Occupied Zone" in Time Attack mode as fast as possible:1
+L181147:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._d0xX2fe120!=0xX2fe120_0xX36c614=21":"0=1":"1=1":"M:0xX36c830":FRAMES:"Ruins of Sur - Time Attack Mode":Clear "Ruins of Sur" in Time Attack Mode as fast as possible:1
+L181148:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._d0xX2fe130!=0xX2fe130_0xX36c614=22":"0=1":"1=1":"M:0xX36c830":FRAMES:"Collapsing Ruins of Sur - Time Attack Mode":Clear "Collapsing Ruins of Sur" in Time Attack Mode as fast as possible:1
+L181149:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._d0xX2fe140!=0xX2fe140_0xX36c614=23":"0=1":"1=1":"M:0xX36c830":FRAMES:"Antimatter Storage - Time Attack Mode":Clear "Antimatter Storage" in Time Attack Mode as fast as possible:1
+L181150:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._d0xX2fe150!=0xX2fe150_0xX36c614=24":"0=1":"1=1":"M:0xX36c830":FRAMES:"Erupting Elzrem - Time Attack Mode":Clear "Erupting Elzrem" in Time Attack Mode as fast as possible:1
+L181151:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._d0xX2fe160!=0xX2fe160_0xX36c614=25":"0=1":"1=1":"M:0xX2fe160":VALUE:"Turba Occupied Zone - Combo Attack Mode":Achieve the biggest combo in "Turba Occupied Zone" in Combo Attack Mode:0
+L181152:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._d0xX2fe170!=0xX2fe170_0xX36c614=26":"0=1":"1=1":"M:0xX2fe170":VALUE:"Mount Atna Comm Tower - Combo Attack Mode":Achieve the biggest combo in "Mount Atna Comm Tower" in Combo Attack Mode:0
+L181153:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._d0xX2fe180!=0xX2fe180_0xX36c614=27":"0=1":"1=1":"M:0xX2fe180":VALUE:"Egg of the Gods - Combo Attack Mode":Achieve the biggest combo in "Egg of the Gods" in Combo Attack Mode:0
+659818|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=0_d0xH39b520=3_0xH39b520=0_0xH2fe807=0":"Movin' On":"Clear \"Turba Occupied Zone\" with a Total Rank of S":::missable:blobdash:25:::::754791
+659819|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=1_d0xH39b521=3_0xH39b521=0_0xH2fe807=0":"Decline of the City":"Clear \"Nayarseri City\" with a Total Rank of S":::missable:blobdash:10:::::754792
+659820|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=2_d0xH39b522=3_0xH39b522=0_0xH2fe807=0":"Approaching Shadows":"Clear \"Legacy of the Exceeders\" with a Total Rank of S":::missable:blobdash:25:::::754793
+659821|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=3_d0xH39b523=3_0xH39b523=0_0xH2fe807=0":"Never Look Back":"Clear \"Giant Observatory\" with a Total Rank of S":::missable:blobdash:10:::::754794
+659822|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=4_d0xH39b524=3_0xH39b524=0_0xH2fe807=0":"Hunter":"Clear \"Jedda's Laboratory\" with a Total Rank of S":::missable:blobdash:5:::::754795
+659823|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=5_d0xH39b525=3_0xH39b525=0_0xH2fe807=0":"Toxic Factory":"Clear \"Underground Science City\" with a Total Rank of S":::missable:blobdash:50:::::754796
+659824|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=6_d0xH39b526=3_0xH39b526=0_0xH2fe807=0":"Hidden Ruins":"Clear \"Ragnarok Ruins\" with a Total Rank of S":::missable:blobdash:25:::::754797
+659825|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=7_d0xH39b527=3_0xH39b527=0_0xH2fe807=0":"Distance":"Clear \"Elm Air Transport Flight\" with a Total Rank of S":::missable:blobdash:25:::::754798
+659826|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=8_d0xH39b528=3_0xH39b528=0_0xH2fe807=0":"Ruins of Tranquility":"Clear \"Ruins of Sur\" with a Total Rank of S":::missable:blobdash:25:::::754799
+659827|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=9_d0xH39b529=3_0xH39b529=0_0xH2fe807=0":"Sky Painter":"Clear \"Collapsing Ruins of Sur\" with a Total Rank of S":::missable:blobdash:25:::::754800
+659828|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=10_d0xH39b52a=3_0xH39b52a=0_0xH2fe807=0":"Eternal Darkness":"Clear \"Antimatter Storage\" with a Total Rank of S":::missable:blobdash:50:::::754801
+659829|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=11_d0xH39b52b=3_0xH39b52b=0_0xH2fe807=0":"Overwhelming Power":"Clear \"Omega Base\" with a Total Rank of S":::missable:blobdash:25:::::754802
+659830|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=12_d0xH39b52c=3_0xH39b52c=0_0xH2fe807=0":"Sorcery":"Clear \"Snowbound Agora Valley\" with a Total Rank of S":::missable:blobdash:25:::::754803
+659831|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=13_d0xH39b52d=3_0xH39b52d=0_0xH2fe807=0":"Escape from the Planet":"Clear \"Agora Valley Rift\" with a Total Rank of S":::missable:blobdash:10:::::754804
+659832|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=14_d0xH39b52e=3_0xH39b52e=0_0xH2fe807=0":"Exceed":"Clear \"Mount Atna Comm Tower\" with a Total Rank of S":::missable:blobdash:25:::::754805
+659833|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=15_d0xH39b52f=3_0xH39b52f=0_0xH2fe807=0":"Into the Air":"Clear \"Skies over Atna City\" with a Total Rank of S":::missable:blobdash:25:::::754806
+659834|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=16_d0xH39b530=3_0xH39b530=0_0xH2fe807=0":"Radiance":"Clear \"Erupting Elzrem\" with a Total Rank of S":::missable:blobdash:25:::::754807
+659835|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=17_d0xH39b531=3_0xH39b531=0_0xH2fe807=0":"Lava Blood":"Clear \"Inside Elzrem\" with a Total Rank of S":::missable:blobdash:25:::::754808
+659836|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=18_d0xH39b532=3_0xH39b532=0_0xH2fe807=0":"Against God":"Clear \"Egg of the Gods\" with a Total Rank of S":::missable:blobdash:10:::::754809

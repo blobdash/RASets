@@ -7,7 +7,7 @@ achievements = OrderedDict({
     659818: Achievement(
         id=659818,
         title="""Movin' On""",
-        description="""Clear Turba Occupied Zone with a Total Rank of S""",
+        description="""Clear \"Turba Occupied Zone\" with a Total Rank of S""",
         points=25,
         badge="754791",
         type=AchievementType.MISSABLE,
@@ -15,7 +15,7 @@ achievements = OrderedDict({
     659819: Achievement(
         id=659819,
         title="""Decline of the City""",
-        description="""Clear Nayarseri City with a Total Rank of S""",
+        description="""Clear \"Nayarseri City\" with a Total Rank of S""",
         points=10,
         badge="754792",
         type=AchievementType.MISSABLE,
@@ -23,7 +23,7 @@ achievements = OrderedDict({
     659820: Achievement(
         id=659820,
         title="""Approaching Shadows""",
-        description="""Clear Legacy of the Exceeders with a Total Rank of S""",
+        description="""Clear \"Legacy of the Exceeders\" with a Total Rank of S""",
         points=25,
         badge="754793",
         type=AchievementType.MISSABLE,
@@ -31,7 +31,7 @@ achievements = OrderedDict({
     659821: Achievement(
         id=659821,
         title="""Never Look Back""",
-        description="""Clear Giant Observatory with a Total Rank of S""",
+        description="""Clear \"Giant Observatory\" with a Total Rank of S""",
         points=10,
         badge="754794",
         type=AchievementType.MISSABLE,
@@ -39,7 +39,7 @@ achievements = OrderedDict({
     659822: Achievement(
         id=659822,
         title="""Hunter""",
-        description="""Clear Jedda's Laboratory with a Total Rank of S""",
+        description="""Clear \"Jedda's Laboratory\" with a Total Rank of S""",
         points=5,
         badge="754795",
         type=AchievementType.MISSABLE,
@@ -47,7 +47,7 @@ achievements = OrderedDict({
     659823: Achievement(
         id=659823,
         title="""Toxic Factory""",
-        description="""Clear Underground Science City with a Total Rank of S""",
+        description="""Clear \"Underground Science City\" with a Total Rank of S""",
         points=50,
         badge="754796",
         type=AchievementType.MISSABLE,
@@ -55,7 +55,7 @@ achievements = OrderedDict({
     659824: Achievement(
         id=659824,
         title="""Hidden Ruins""",
-        description="""Clear Ragnarok Ruins with a Total Rank of S""",
+        description="""Clear \"Ragnarok Ruins\" with a Total Rank of S""",
         points=25,
         badge="754797",
         type=AchievementType.MISSABLE,
@@ -63,7 +63,7 @@ achievements = OrderedDict({
     659825: Achievement(
         id=659825,
         title="""Distance""",
-        description="""Clear Elm Air Transport Flight with a Total Rank of S""",
+        description="""Clear \"Elm Air Transport Flight\" with a Total Rank of S""",
         points=25,
         badge="754798",
         type=AchievementType.MISSABLE,
@@ -71,7 +71,7 @@ achievements = OrderedDict({
     659826: Achievement(
         id=659826,
         title="""Ruins of Tranquility""",
-        description="""Clear Ruins of Sur with a Total Rank of S""",
+        description="""Clear \"Ruins of Sur\" with a Total Rank of S""",
         points=25,
         badge="754799",
         type=AchievementType.MISSABLE,
@@ -79,7 +79,7 @@ achievements = OrderedDict({
     659827: Achievement(
         id=659827,
         title="""Sky Painter""",
-        description="""Clear Collapsing Ruins of Sur with a Total Rank of S""",
+        description="""Clear \"Collapsing Ruins of Sur\" with a Total Rank of S""",
         points=25,
         badge="754800",
         type=AchievementType.MISSABLE,
@@ -87,7 +87,7 @@ achievements = OrderedDict({
     659828: Achievement(
         id=659828,
         title="""Eternal Darkness""",
-        description="""Clear Antimatter Storage with a Total Rank of S""",
+        description="""Clear \"Antimatter Storage\" with a Total Rank of S""",
         points=50,
         badge="754801",
         type=AchievementType.MISSABLE,
@@ -95,7 +95,7 @@ achievements = OrderedDict({
     659829: Achievement(
         id=659829,
         title="""Overwhelming Power""",
-        description="""Clear Omega Base with a Total Rank of S""",
+        description="""Clear \"Omega Base\" with a Total Rank of S""",
         points=25,
         badge="754802",
         type=AchievementType.MISSABLE,
@@ -103,7 +103,7 @@ achievements = OrderedDict({
     659830: Achievement(
         id=659830,
         title="""Sorcery""",
-        description="""Clear Snowbound Agora Valley with a Total Rank of S""",
+        description="""Clear \"Snowbound Agora Valley\" with a Total Rank of S""",
         points=25,
         badge="754803",
         type=AchievementType.MISSABLE,
@@ -111,7 +111,7 @@ achievements = OrderedDict({
     659831: Achievement(
         id=659831,
         title="""Escape from the Planet""",
-        description="""Clear Agora Valley Rift with a Total Rank of S""",
+        description="""Clear \"Agora Valley Rift\" with a Total Rank of S""",
         points=10,
         badge="754804",
         type=AchievementType.MISSABLE,
@@ -119,7 +119,7 @@ achievements = OrderedDict({
     659832: Achievement(
         id=659832,
         title="""Exceed""",
-        description="""Clear Mount Atna Comm Tower with a Total Rank of S""",
+        description="""Clear \"Mount Atna Comm Tower\" with a Total Rank of S""",
         points=25,
         badge="754805",
         type=AchievementType.MISSABLE,
@@ -127,7 +127,7 @@ achievements = OrderedDict({
     659833: Achievement(
         id=659833,
         title="""Into the Air""",
-        description="""Clear Skies over Atna City with a Total Rank of S""",
+        description="""Clear \"Skies over Atna City\" with a Total Rank of S""",
         points=25,
         badge="754806",
         type=AchievementType.MISSABLE,
@@ -135,7 +135,7 @@ achievements = OrderedDict({
     659834: Achievement(
         id=659834,
         title="""Radiance""",
-        description="""Clear Erupting Elzrem with a Total Rank of S""",
+        description="""Clear \"Erupting Elzrem\" with a Total Rank of S""",
         points=25,
         badge="754807",
         type=AchievementType.MISSABLE,
@@ -143,7 +143,7 @@ achievements = OrderedDict({
     659835: Achievement(
         id=659835,
         title="""Lava Blood""",
-        description="""Clear Inside Elzrem with a Total Rank of S""",
+        description="""Clear \"Inside Elzrem\" with a Total Rank of S""",
         points=25,
         badge="754808",
         type=AchievementType.MISSABLE,
@@ -151,7 +151,7 @@ achievements = OrderedDict({
     659836: Achievement(
         id=659836,
         title="""Against God""",
-        description="""Clear Egg of the Gods with a Total Rank of S""",
+        description="""Clear \"Egg of the Gods\" with a Total Rank of S""",
         points=10,
         badge="754809",
         type=AchievementType.MISSABLE,
