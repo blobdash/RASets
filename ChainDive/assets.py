@@ -334,7 +334,7 @@ achievements = OrderedDict({
     660250: Achievement(
         id=660250,
         title="""Turba Destruction""",
-        description="""Clear \"Turba Occupied Zone\" with a Total Rank of A or better""",
+        description="""Clear \"Turba Occupied Zone\" with a Total Rank of A or higher""",
         points=3,
         badge="753745",
         type=AchievementType.MISSABLE,
@@ -342,7 +342,7 @@ achievements = OrderedDict({
     660251: Achievement(
         id=660251,
         title="""Fly High""",
-        description="""Clear \"Nayarseri City\" with a Total Rank of A or better""",
+        description="""Clear \"Nayarseri City\" with a Total Rank of A or higher""",
         points=5,
         badge="753746",
         type=AchievementType.MISSABLE,
@@ -350,7 +350,7 @@ achievements = OrderedDict({
     660252: Achievement(
         id=660252,
         title="""Rolling Menace""",
-        description="""Clear \"Legacy of the Exceeders\" with a Total Rank of A or better""",
+        description="""Clear \"Legacy of the Exceeders\" with a Total Rank of A or higher""",
         points=10,
         badge="753747",
         type=AchievementType.MISSABLE,
@@ -358,7 +358,7 @@ achievements = OrderedDict({
     660253: Achievement(
         id=660253,
         title="""Beyond the Heavens""",
-        description="""Clear \"Giant Observatory\" with a Total Rank of A or better""",
+        description="""Clear \"Giant Observatory\" with a Total Rank of A or higher""",
         points=5,
         badge="753748",
         type=AchievementType.MISSABLE,
@@ -366,7 +366,7 @@ achievements = OrderedDict({
     660254: Achievement(
         id=660254,
         title="""Maze Conquered""",
-        description="""Clear \"Jedda's Laboratory\" with a Total Rank of A or better""",
+        description="""Clear \"Jedda's Laboratory\" with a Total Rank of A or higher""",
         points=2,
         badge="753870",
         type=AchievementType.MISSABLE,
@@ -374,7 +374,7 @@ achievements = OrderedDict({
     660255: Achievement(
         id=660255,
         title="""Flosser Savior""",
-        description="""Clear \"Underground Science City\" with a Total Rank of A or better or better""",
+        description="""Clear \"Underground Science City\" with a Total Rank of A or higher""",
         points=10,
         badge="753871",
         type=AchievementType.MISSABLE,
@@ -382,7 +382,7 @@ achievements = OrderedDict({
     660256: Achievement(
         id=660256,
         title="""Dust to Dust""",
-        description="""Clear \"Ragnarok Ruins\" with a Total Rank of A or better""",
+        description="""Clear \"Ragnarok Ruins\" with a Total Rank of A or higher""",
         points=5,
         badge="753872",
         type=AchievementType.MISSABLE,
@@ -390,7 +390,7 @@ achievements = OrderedDict({
     660257: Achievement(
         id=660257,
         title="""EAP270 Safe Again""",
-        description="""Clear \"Elm Air Transport Flight\" with a Total Rank of A or better""",
+        description="""Clear \"Elm Air Transport Flight\" with a Total Rank of A or higher""",
         points=5,
         badge="753873",
         type=AchievementType.MISSABLE,
@@ -398,7 +398,7 @@ achievements = OrderedDict({
     660258: Achievement(
         id=660258,
         title="""Legacy of the Fallen""",
-        description="""Clear \"Ruins of Sur\" with a Total Rank of A or better""",
+        description="""Clear \"Ruins of Sur\" with a Total Rank of A or higher""",
         points=5,
         badge="753991",
         type=AchievementType.MISSABLE,
@@ -406,7 +406,7 @@ achievements = OrderedDict({
     660259: Achievement(
         id=660259,
         title="""Efficient Princess Saver""",
-        description="""Clear \"Collapsing Ruins of Sur\" with a Total Rank of A or better""",
+        description="""Clear \"Collapsing Ruins of Sur\" with a Total Rank of A or higher""",
         points=3,
         badge="753992",
         type=AchievementType.MISSABLE,
@@ -414,7 +414,7 @@ achievements = OrderedDict({
     660260: Achievement(
         id=660260,
         title="""At the Speed of Light""",
-        description="""Clear \"Antimatter Storage\" with a Total Rank of A or better""",
+        description="""Clear \"Antimatter Storage\" with a Total Rank of A or higher""",
         points=5,
         badge="753993",
         type=AchievementType.MISSABLE,
@@ -422,7 +422,7 @@ achievements = OrderedDict({
     660261: Achievement(
         id=660261,
         title="""Barrier Surge""",
-        description="""Clear \"Omega Base\" with a Total Rank of A or better""",
+        description="""Clear \"Omega Base\" with a Total Rank of A or higher""",
         points=5,
         badge="753994",
         type=AchievementType.MISSABLE,
@@ -430,7 +430,7 @@ achievements = OrderedDict({
     660262: Achievement(
         id=660262,
         title="""Snow Storm""",
-        description="""Clear \"Snowbound Agora Valley\" with a Total Rank of A or better""",
+        description="""Clear \"Snowbound Agora Valley\" with a Total Rank of A or higher""",
         points=5,
         badge="753995",
         type=AchievementType.MISSABLE,
@@ -438,7 +438,7 @@ achievements = OrderedDict({
     660263: Achievement(
         id=660263,
         title="""Sick Moves""",
-        description="""Clear \"Agora Valley Rift\" with a Total Rank of A or better""",
+        description="""Clear \"Agora Valley Rift\" with a Total Rank of A or higher""",
         points=3,
         badge="753996",
         type=AchievementType.MISSABLE,
@@ -446,7 +446,7 @@ achievements = OrderedDict({
     660264: Achievement(
         id=660264,
         title="""No Signal Loss""",
-        description="""Clear \"Mount Atna Comm Tower\" with a Total Rank of A or better""",
+        description="""Clear \"Mount Atna Comm Tower\" with a Total Rank of A or higher""",
         points=5,
         badge="753997",
         type=AchievementType.MISSABLE,
@@ -454,7 +454,7 @@ achievements = OrderedDict({
     660265: Achievement(
         id=660265,
         title="""Master of the Sky""",
-        description="""Clear \"Skies over Atna City\" with a Total Rank of A or better""",
+        description="""Clear \"Skies over Atna City\" with a Total Rank of A or higher""",
         points=5,
         badge="753998",
         type=AchievementType.MISSABLE,
@@ -462,7 +462,7 @@ achievements = OrderedDict({
     660266: Achievement(
         id=660266,
         title="""Blazing Hot""",
-        description="""Clear \"Erupting Elzrem\" with a Total Rank of A or better""",
+        description="""Clear \"Erupting Elzrem\" with a Total Rank of A or higher""",
         points=5,
         badge="753999",
         type=AchievementType.MISSABLE,
@@ -470,7 +470,7 @@ achievements = OrderedDict({
     660267: Achievement(
         id=660267,
         title="""Heart of the Volcano""",
-        description="""Clear \"Inside Elzrem\" with a Total Rank of A or better""",
+        description="""Clear \"Inside Elzrem\" with a Total Rank of A or higher""",
         points=10,
         badge="754000",
         type=AchievementType.MISSABLE,
@@ -478,7 +478,7 @@ achievements = OrderedDict({
     660268: Achievement(
         id=660268,
         title="""Final Showdown""",
-        description="""Clear \"Egg of the Gods\" with a Total Rank of A or better""",
+        description="""Clear \"Egg of the Gods\" with a Total Rank of A or higher""",
         points=3,
         badge="754001",
         type=AchievementType.MISSABLE,
