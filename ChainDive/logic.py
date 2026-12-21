@@ -24,7 +24,7 @@ class Stage:
     
     def cleared(self, minimumRank: int | NoneType = None):
         cond = group(
-            end_screen(),
+            end_screen(self),
             Memory.CURRENT_STAGE_ID == self.STAGEID
         )
         if minimumRank is not None:
@@ -46,7 +46,7 @@ class Stage:
         lb.lower_is_better = True
         lb.format = LeaderboardFormat.FRAMES
         lb.add_start(group(
-            end_screen(),
+            end_screen(self),
             Memory.CURRENT_STAGE_ID == self.STAGEID
         ))
         lb.add_submit(always_true())
@@ -153,11 +153,17 @@ def level_checkpoint(stage: Stage):
         (Memory.MENU_FLOW_CONTROLLER == 0x0c).with_hits(1),
     )
 
-def end_screen():
-    return group(
-        delta(Memory.MENU_STATE) == 0x00,
-        Memory.MENU_STATE == 0x002fe350
-    )
+def end_screen(stage: Stage):
+    if stage.STAGEID == 0x12:
+        return group(
+            delta(Memory.MENU_STATE) == 0x00,
+            Memory.MENU_STATE == 0x002fe370
+        )
+    else:
+        return group(
+            delta(Memory.MENU_STATE) == 0x00,
+            Memory.MENU_STATE == 0x002fe350
+        )
 
 def end_screen_trigger():
     return group(

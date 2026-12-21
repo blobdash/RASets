@@ -18,7 +18,7 @@ ChainDive
 660246:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=15":"Emergency Landing":"Clear \"Skies over Atna City\"":::progression:blobdash:5:::::753987
 660247:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=16":"Fire Hazard":"Clear \"Erupting Elzrem\"":::progression:blobdash:5:::::753988
 660248:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=17":"Molten Crater":"Clear \"Inside Elzrem\"":::progression:blobdash:10:::::753989
-660249:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=18":"Become as Gods":"Clear \"Egg of the Gods\"":::win_condition:blobdash:10:::::753990
+660249:"d0xX39c118=0_0xX39c118=3138416_0xX36c614=18":"Become as Gods":"Clear \"Egg of the Gods\"":::win_condition:blobdash:10:::::753990
 661206:"d0xX29a88c=0_0xX29a88c=1_d0xX29a890=1_0xX29a890=2_0xX39c118=0_0xX36d454=14":"Surely There's Another Ending":"Clear the game a second time and unlock Combo Attack Mode"::::blobdash:10:::::755011
 661207:"Z:0xX39c118=3138160_N:0xX36c614=0_N:0xX36c830=1_0xX36d454=12.1._T:d0xX39c118=0_T:0xX39c118=3138384_R:0xH36c6f5=1":"Who Needs Superpowers":"Clear \"Turba Occupied Zone\" without using the Time Freeze mechanic":::missable:blobdash:5:::::755012
 661214:"Z:0xX39c118=3138160_N:0xX36c614=1_N:0xX36c830=1_0xX36d454=12.1._T:d0xX39c118=0_T:0xX39c118=3138384_R:0xX36c830>6000":"Night Cruising":"Clear \"Nayarseri City\" in under 1 minute and 40 seconds":::missable:blobdash:5:::::755015
@@ -60,7 +60,7 @@ ChainDive
 660265:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=15_d0xH39b52f=3_0xH39b52f<=1_0xH2fe807<=1":"Master of the Sky":"Clear \"Skies over Atna City\" with a Total Rank of A or higher":::missable:blobdash:5:::::753998
 660266:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=16_d0xH39b530=3_0xH39b530<=1_0xH2fe807<=1":"Blazing Hot":"Clear \"Erupting Elzrem\" with a Total Rank of A or higher":::missable:blobdash:5:::::753999
 660267:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=17_d0xH39b531=3_0xH39b531<=1_0xH2fe807<=1":"Heart of the Volcano":"Clear \"Inside Elzrem\" with a Total Rank of A or higher":::missable:blobdash:10:::::754000
-660268:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=18_d0xH39b532=3_0xH39b532<=1_0xH2fe807<=1":"Final Showdown":"Clear \"Egg of the Gods\" with a Total Rank of A or higher":::missable:blobdash:3:::::754001
+660268:"d0xX39c118=0_0xX39c118=3138416_0xX36c614=18_d0xH39b532=3_0xH39b532<=1_0xH2fe807<=1":"Final Showdown":"Clear \"Egg of the Gods\" with a Total Rank of A or higher":::missable:blobdash:3:::::754001
 L181127:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=0":"0=1":"1=1":"M:0xX36c830":FRAMES:"Turba Occupied Zone - Story Time Trial":Clear "Turba Occupied Zone" as fast as possible:1
 L181128:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=1":"0=1":"1=1":"M:0xX36c830":FRAMES:"Nayarseri City - Story Time Trial":Clear "Nayarseri City" as fast as possible:1
 L181129:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=2":"0=1":"1=1":"M:0xX36c830":FRAMES:"Legacy of the Exceeders - Story Time Trial":Clear "Legacy of the Exceeders" as fast as possible:1
@@ -79,7 +79,7 @@ L181141:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=14":"0=1":"1=1":"M:0xX36c830":
 L181142:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=15":"0=1":"1=1":"M:0xX36c830":FRAMES:"Skies over Atna City - Story Time Trial":Clear "Skies over Atna City" as fast as possible:1
 L181143:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=16":"0=1":"1=1":"M:0xX36c830":FRAMES:"Erupting Elzrem - Story Time Trial":Clear "Erupting Elzrem" as fast as possible:1
 L181144:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=17":"0=1":"1=1":"M:0xX36c830":FRAMES:"Inside Elzrem - Story Time Trial":Clear "Inside Elzrem" as fast as possible:1
-L181145:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=18":"0=1":"1=1":"M:0xX36c830":FRAMES:"Egg of the Gods - Story Time Trial":Clear "Egg of the Gods" as fast as possible:1
+L181145:"d0xX39c118=0_0xX39c118=3138416_0xX36c614=18":"0=1":"1=1":"M:0xX36c830":FRAMES:"Egg of the Gods - Story Time Trial":Clear "Egg of the Gods" as fast as possible:1
 L181146:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._d0xX2fe110!=0xX2fe110_0xX36c614=20":"0=1":"1=1":"M:0xX36c830":FRAMES:"Turba Occupied Zone - Time Attack Mode":Clear "Turba Occupied Zone" in Time Attack mode as fast as possible:1
 L181147:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._d0xX2fe120!=0xX2fe120_0xX36c614=21":"0=1":"1=1":"M:0xX36c830":FRAMES:"Ruins of Sur - Time Attack Mode":Clear "Ruins of Sur" in Time Attack Mode as fast as possible:1
 L181148:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._d0xX2fe130!=0xX2fe130_0xX36c614=22":"0=1":"1=1":"M:0xX36c830":FRAMES:"Collapsing Ruins of Sur - Time Attack Mode":Clear "Collapsing Ruins of Sur" in Time Attack Mode as fast as possible:1
@@ -106,4 +106,4 @@ L181153:"Z:0xX36d454=6_N:d0xX36d454=11_0xX36d454=12.1._d0xX2fe180!=0xX2fe180_0xX
 659833|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=15_d0xH39b52f=3_0xH39b52f=0_0xH2fe807=0":"Into the Air":"Clear \"Skies over Atna City\" with a Total Rank of S":::missable:blobdash:25:::::754806
 659834|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=16_d0xH39b530=3_0xH39b530=0_0xH2fe807=0":"Radiance":"Clear \"Erupting Elzrem\" with a Total Rank of S":::missable:blobdash:25:::::754807
 659835|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=17_d0xH39b531=3_0xH39b531=0_0xH2fe807=0":"Lava Blood":"Clear \"Inside Elzrem\" with a Total Rank of S":::missable:blobdash:25:::::754808
-659836|50034:"d0xX39c118=0_0xX39c118=3138384_0xX36c614=18_d0xH39b532=3_0xH39b532=0_0xH2fe807=0":"Against God":"Clear \"Egg of the Gods\" with a Total Rank of S":::missable:blobdash:10:::::754809
+659836|50034:"d0xX39c118=0_0xX39c118=3138416_0xX36c614=18_d0xH39b532=3_0xH39b532=0_0xH2fe807=0":"Against God":"Clear \"Egg of the Gods\" with a Total Rank of S":::missable:blobdash:10:::::754809

@@ -657,6 +657,7 @@ class Memory:
     0x002fe330 = Time Attack Result Screen
     0x002fe340 = Combo Attack Result Screen
     0x002fe350 = End Screen
+    0x002fe370 = Credits End Screen
     """
 
     LAST_LOADED_PACK = (0x3adec8)
