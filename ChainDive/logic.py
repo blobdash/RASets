@@ -30,13 +30,11 @@ class Stage:
         if minimumRank is not None:
             if minimumRank == Rank.S:
                 cond.append(group(
-                    delta(self.SAVEDATA_RANK) == 0x03,
                     self.SAVEDATA_RANK == minimumRank,
                     Memory.TOTAL_RANK_ON_END_SCREEN == minimumRank
                 ))
             else:
                 cond.append(group(
-                    delta(self.SAVEDATA_RANK) == 0x03,
                     self.SAVEDATA_RANK <= minimumRank,
                     Memory.TOTAL_RANK_ON_END_SCREEN <= minimumRank
                 ))

@@ -322,7 +322,7 @@ achievements = OrderedDict({
         title="""Mountain Combo Master""",
         description="""Achieve a combo of 25 in \"Mount Atna Comm Tower\" in Combo Attack Mode""",
         points=10,
-        badge="755030",
+        badge="756883",
     ),
     660324: Achievement(
         id=660324,
