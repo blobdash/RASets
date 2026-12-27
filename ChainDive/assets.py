@@ -222,7 +222,7 @@ achievements = OrderedDict({
     661220: Achievement(
         id=661220,
         title="""Outrunning with Style""",
-        description="""Clear \"Antimatter Storage\" without jumping more than once""",
+        description="""Clear \"Antimatter Storage\" without leaving the ground more than once""",
         points=10,
         badge="755025",
         type=AchievementType.MISSABLE,
@@ -293,7 +293,7 @@ achievements = OrderedDict({
         id=660311,
         title="""Rubble Rumble""",
         description="""Clear \"Collapsing Ruins of Sur\" in Time Attack Mode in under 30 seconds""",
-        points=10,
+        points=25,
         badge="755039",
     ),
     660312: Achievement(
